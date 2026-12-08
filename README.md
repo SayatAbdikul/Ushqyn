@@ -58,6 +58,23 @@ The latest [implementation decision round](docs/research/PHASE_6_IMPLEMENTATION_
 keeps factorization and resident-preemption experiments as research evidence.
 The selected release uses the original validated dense programs.
 
+## License
+
+- **Hardware.** [CERN-OHL-W-2.0](LICENSES/CERN-OHL-W-2.0.txt) covers
+  Ushqyn's original hardware design files. These include the RTL in `rtl/`
+  and `hardware/`, plus the FPGA constraints, board configuration, and FPGA
+  build scripts in `hardware/`.
+- **Software and documentation.** [Apache-2.0](LICENSES/Apache-2.0.txt) covers
+  Ushqyn's original compiler, reference models, host tools, test and simulation
+  harnesses, software build and verification tools, and documentation.
+
+The [Ushqyn repository](https://github.com/SayatAbdikul/Ushqyn) is the source
+location for the hardware design. Third-party material retains its own terms.
+This includes the [imported NESTang SDRAM controller](hardware/phase4_sdram/third_party/LICENSE),
+Gowin-generated IP, and upstream [benchmark models and data](benchmarks/README.md).
+Those terms also apply to third-party material in release bitstreams and
+benchmark fixtures.
+
 ## Historical v1 architecture
 
 The feature list and workflow below describe the older instruction-set design,
