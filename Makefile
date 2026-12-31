@@ -50,6 +50,9 @@ help:
 	@echo "  p7-check       Verify the Phase 7 image, inputs, timing and simulated targets"
 	@echo "  p7-extract     Extract the Phase 7 FPGA image and four loadable programs"
 	@echo "  p7-replay      Replay all 14 inputs in three simulated memory settings"
+	@echo "  p8-check       Verify Phase 8 timing, outputs and both 30% latency targets"
+	@echo "  p8-extract     Prepare the 54 MHz image and broadcast-pooling programs"
+	@echo "  p8-replay      Replay Phase 8 RTL, memory controls and fault recovery"
 	@echo "  heavy-test     Full MLP MNIST cocotb test (requires Verilator)"
 	@echo "                 Pass NUM_IMAGES=N to test N images (default: 2 here)."
 	@echo "  clean          Remove generated artifacts and caches"
@@ -114,6 +117,17 @@ p7-extract:
 
 p7-replay:
 	$(PYTHON) tools/phase7/release.py replay
+
+.PHONY: p8-check p8-extract p8-replay
+p8-check:
+	$(PYTHON) tools/phase8/release.py check
+	$(PYTHON) -m unittest discover -s test/phase8
+
+p8-extract:
+	$(PYTHON) tools/phase8/release.py extract
+
+p8-replay:
+	$(PYTHON) tools/phase8/release.py replay
 
 .PHONY: p6-opt-fixtures p6-opt-native p6-opt-search p6-opt-audit
 p6-opt-fixtures:

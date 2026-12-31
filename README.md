@@ -17,6 +17,12 @@ programmable 32-multiplier accelerator, original MLPerf Tiny models, both
 local models and hardware Softmax. Its timing and simulation results are
 separate from the physical Phase 6 measurements above.
 
+The [Phase 8 board test package](hardware/releases/phase8/README.md) passes
+static timing at 54 MHz. In burst-memory simulation, mean device latency
+through Softmax fell to **2.225 ms KWS** and **5.248 ms VWW**. These are
+39.5% and 43.5% below the Phase 7 simulations on the same original inputs.
+Physical board testing is pending.
+
 The earlier reset-corrected G3 on-chip release separately passed MLP → SmallCNN →
 MLP with 1,000 exact jobs per stage and a 10,000-image SmallCNN run. The Phase 4
 release established exact autonomous SDRAM execution of all 22 KWS and 58 VWW
