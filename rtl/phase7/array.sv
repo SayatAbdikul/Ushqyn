@@ -1,0 +1,128 @@
+// 4 pixels x 4 channels. On a valid/ready edge, k=0 uses the low
+// 32-bit words of in_x and in_w. K_LANES=2 adds the upper words.
+// Each word has pixel (x) or channel (w) 0 in the least significant byte.
+// Set the unused final weight word to zero for an odd reduction.
+// Depthwise uses one input per cell and only the low weight word.
+//
+// in_first replaces the sum. in_last snapshots all 16 sums, including
+// this beat. Output order is pixel first, channels 0..3 within each pixel.
+// All values are raw signed INT8. The consumer applies corrected bias.
+// Require every prefix to fit ACC_BITS. The caller must prove this bound.
+module phase7_array #(
+    parameter integer K_LANES = 1,
+    parameter integer ACC_BITS = 32,
+    parameter bit OVERLAP = 1
+) (
+    input  logic clk, rst_n, flush,
+    input  logic in_valid,
+    output logic in_ready,
+    input  logic in_first, in_last, in_depthwise,
+    input  logic [63:0] in_x, in_w,
+    input  logic [127:0] in_dw,
+    output logic out_valid,
+    input  logic out_ready,
+    output logic [3:0] out_index,
+    output logic signed [31:0] out_sum,
+    output logic busy
+);
+    logic product_valid, product_first, product_last;
+    logic term_valid, term_first, term_last;
+    logic partial, draining, serial_wait;
+    logic signed [ACC_BITS-1:0] snapshot [0:15];
+
+    wire enabled = rst_n && !flush;
+    assign out_valid = enabled && draining;
+    wire pop = out_valid && out_ready;
+    wire finish = pop && out_index == 4'd15;
+    // A blocked snapshot only freezes the pipeline when another block
+    // reaches its final addition. The old output can continue to drain.
+    wire step = !(term_valid && term_last && draining && !finish);
+    assign in_ready = enabled && step && (OVERLAP || !serial_wait || finish);
+    wire push = in_valid && in_ready;
+    wire capture = step && term_valid && term_last;
+    assign busy = enabled && (partial || product_valid || term_valid || draining);
+    assign out_sum = {{(32-ACC_BITS){snapshot[0][ACC_BITS-1]}},snapshot[0]};
+
+    // Reset only occupancy and index. Neither the pipeline data nor the
+    // accumulators are consumed after a flush until a new first beat arrives.
+    task automatic clear_control;
+        begin
+            product_valid <= 0;
+            term_valid <= 0;
+            partial <= 0;
+            serial_wait <= 0;
+            draining <= 0;
+            out_index <= 0;
+        end
+    endtask
+    always_ff @(posedge clk or negedge rst_n) begin
+        if (!rst_n) clear_control();
+        else if (flush) clear_control();
+        else begin
+            if (step) begin
+                product_valid <= push;
+                term_valid <= product_valid;
+            end
+            if (push) partial <= !in_last;
+            if (push && in_last) serial_wait <= 1;
+            else if (finish) serial_wait <= 0;
+            if (capture) begin
+                draining <= 1;
+                out_index <= 0;
+            end else if (pop) begin
+                draining <= !finish;
+                out_index <= out_index + 1'b1;
+            end
+        end
+    end
+
+    always_ff @(posedge clk) if (step) begin
+        product_first <= in_first;
+        product_last <= in_last;
+        term_first <= product_first;
+        term_last <= product_last;
+    end
+
+    for (genvar i = 0; i < 16; i = i+1) begin : cells
+        localparam integer R = i/4, C = i%4;
+        wire signed [7:0] x0 = in_depthwise ? in_dw[i*8+:8] : in_x[R*8+:8];
+        wire signed [7:0] w0 = in_w[C*8+:8];
+        logic signed [15:0] p0;
+        logic signed [16:0] term;
+        logic signed [ACC_BITS-1:0] acc;
+        always_ff @(posedge clk) if (step) p0 <= x0 * w0;
+        if (K_LANES == 2) begin : paired
+            wire signed [7:0] x1 = in_x[32+R*8+:8];
+            wire signed [7:0] w1 = in_depthwise ? 8'sd0 : in_w[32+C*8+:8];
+            logic signed [15:0] p1;
+            always_ff @(posedge clk) if (step) begin
+                p1 <= x1 * w1;
+                term <= {p0[15],p0} + {p1[15],p1};
+            end
+        end else begin : single
+            always_ff @(posedge clk) if (step) term <= {p0[15],p0};
+        end
+
+        wire [ACC_BITS-1:0] addend = {{(ACC_BITS-17){term[16]}},term};
+        wire [ACC_BITS-1:0] sum = (term_first ? {ACC_BITS{1'b0}} : acc) + addend;
+        always_ff @(posedge clk) if (step && term_valid) acc <= sum;
+        // A shift register avoids a 16-way mux on the signed output.
+        if (i < 15) begin : shift
+            always_ff @(posedge clk) begin
+                if (capture) snapshot[i] <= sum;
+                else if (pop) snapshot[i] <= snapshot[i+1];
+            end
+        end else begin : end_of_chain
+            always_ff @(posedge clk) if (capture) snapshot[i] <= sum;
+        end
+    end
+
+`ifndef SYNTHESIS
+    initial begin
+        if (K_LANES != 1 && K_LANES != 2) $fatal(1, "Expected K_LANES=1 or 2");
+        if (ACC_BITS < 17 || ACC_BITS > 32) $fatal(1, "Expected ACC_BITS in [17,32]");
+    end
+    always @(posedge clk) if (push && (partial == in_first))
+        $fatal(1, "Missing or repeated in_first");
+`endif
+endmodule

@@ -1,0 +1,160 @@
+{
+  "scope": "Host packing from quantized bytes to packed bytes in memory. Excludes feature preparation, map setup, file I/O, upload and device execution.",
+  "clock": "perf_counter_ns",
+  "warmup_per_input": 20,
+  "repetitions_per_input": 300,
+  "machine": "arm64",
+  "os": "Darwin",
+  "python": "3.13.7",
+  "numpy": "2.3.5",
+  "script_sha256": "b1e7d94b2f82d9ddaed7ea16f2761b437258a8557036c4e30c3f7bb7c646abcc",
+  "inventory_sha256": "3026b56fc300fd026504bb9d84b855d288f8cfb44e7d5d68a2352302940193ff",
+  "mapping_setup_us": {
+    "original-kws": 618.584,
+    "local-kws": 316.541,
+    "original-vww": 7029.5,
+    "local-vww": 2852.875
+  },
+  "cases": [
+    {
+      "name": "original-kws-pinned",
+      "layout": "NHWC",
+      "source_bytes": 490,
+      "source_sha256": "ccadc642dec19c4a7f9522207ef8f1b60af7164a86894e03b68b7f5b723503e4",
+      "packed_bytes": 5120,
+      "packed_sha256": "d041a79c3e6f7fc613bf6c47abae1956ed5ccd18ae2eb7f4f4bf7e5f7fe394cf",
+      "exact": true,
+      "median_us": 14.916
+    },
+    {
+      "name": "original-kws-1",
+      "layout": "NHWC",
+      "source_bytes": 490,
+      "source_sha256": "98344c4aea43a4cac9c729d01f7ac534310edb81bfe93920843e7cd52c4c21f1",
+      "packed_bytes": 5120,
+      "packed_sha256": "98f162c43b0808d00cd2681e2b45507cd4fdf5b4be8297c8a74610624b88e69d",
+      "exact": true,
+      "median_us": 19.125
+    },
+    {
+      "name": "original-kws-2",
+      "layout": "NHWC",
+      "source_bytes": 490,
+      "source_sha256": "4fc5e080c555db166a4fcbeb734b7ac20bbeb329e6faf46c47c14e3145ee5149",
+      "packed_bytes": 5120,
+      "packed_sha256": "7f49ea9aad1f3a5266ebcbec2b54b075a9bb1fe63a4cd59146cbd79833298a71",
+      "exact": true,
+      "median_us": 19.083
+    },
+    {
+      "name": "original-kws-3",
+      "layout": "NHWC",
+      "source_bytes": 490,
+      "source_sha256": "f8d089c95bf19e6e541e1243749954a2c024cfa25e8daf52c004b9afd7e41f2d",
+      "packed_bytes": 5120,
+      "packed_sha256": "d54455aa4409f854ff5ff7977298f70da76da5db94a910d88646176f792bc727",
+      "exact": true,
+      "median_us": 19.167
+    },
+    {
+      "name": "original-kws-4",
+      "layout": "NHWC",
+      "source_bytes": 490,
+      "source_sha256": "252bac026aecbc9d5c042b89c68a6ed476c3d6a430b62d7bbd31e29be7f2ecd9",
+      "packed_bytes": 5120,
+      "packed_sha256": "4c1b4ccb39a6f3eca4d752cfde53f1cd49a0d747d0bca7d49469229b9ff2b79c",
+      "exact": true,
+      "median_us": 14.6665
+    },
+    {
+      "name": "original-kws-stress",
+      "layout": "NHWC",
+      "source_bytes": 490,
+      "source_sha256": "9a85e16144df9fb21fadfc5367fcf4aa9af42d35f0ed41f78fe662e3c5685594",
+      "packed_bytes": 5120,
+      "packed_sha256": "4a5bed1000a3a48a2d72c885e18332d76cff5052a28aae588cb43e203a0f1fe1",
+      "exact": true,
+      "median_us": 15.459
+    },
+    {
+      "name": "local-kws-pinned",
+      "layout": "NCHW",
+      "source_bytes": 490,
+      "source_sha256": "5f4ad0b2d11bf1cccab552fb5a4d95d082b70f2d1fe2459127673d270cb1cdf4",
+      "packed_bytes": 5120,
+      "packed_sha256": "ded300e33140d22e27aaccfce2e2810a14c0a5bd1e724a0b6b4489d906797e48",
+      "exact": true,
+      "median_us": 15.25
+    },
+    {
+      "name": "local-kws-stress",
+      "layout": "NCHW",
+      "source_bytes": 490,
+      "source_sha256": "f5a39d28d31a28fb07370194433bdc062491431bc7f44f6506f61c80d754d14b",
+      "packed_bytes": 5120,
+      "packed_sha256": "ff165bda24fb00a052fa8e73317691758057149f032255f0e2a13215f8ac215c",
+      "exact": true,
+      "median_us": 15.0
+    },
+    {
+      "name": "original-vww-pinned",
+      "layout": "NHWC",
+      "source_bytes": 27648,
+      "source_sha256": "53dc2bf5d7146e4bfe3e08b480f5ac78117cf29949b69985b4eb324d5819de26",
+      "packed_bytes": 64512,
+      "packed_sha256": "956f3552d934b44d3464af657e30a4c9697073fc23c527128d2fdb8431ea4896",
+      "exact": true,
+      "median_us": 156.604
+    },
+    {
+      "name": "original-vww-1",
+      "layout": "NHWC",
+      "source_bytes": 27648,
+      "source_sha256": "f472b816605331d82463cc8d38b72ed28ef93d30775a7c3dd9030879badcd482",
+      "packed_bytes": 64512,
+      "packed_sha256": "45b1731cbf0bf344f939f46210ed43703545a99db03da75efe3d4dcd1657d5ae",
+      "exact": true,
+      "median_us": 193.354
+    },
+    {
+      "name": "original-vww-2",
+      "layout": "NHWC",
+      "source_bytes": 27648,
+      "source_sha256": "ddd4b24f288e3a79512f63c4c9b8e959cbe41ac5e745721a73103d1c807d6513",
+      "packed_bytes": 64512,
+      "packed_sha256": "bb372f30b386b9e95c1b5b3ba49e17f4bb1c30639de657801457ece92e5f3b77",
+      "exact": true,
+      "median_us": 154.458
+    },
+    {
+      "name": "original-vww-stress",
+      "layout": "NHWC",
+      "source_bytes": 27648,
+      "source_sha256": "ced52b88abfb4583d9fc73f7d04b18eb55ac1a6a8169b0d2fe24bca0baef368c",
+      "packed_bytes": 64512,
+      "packed_sha256": "0c81f2accad8bc92b43b4eaac6a9cb847a2d4631ebdc8c93b87638e16c162463",
+      "exact": true,
+      "median_us": 135.5835
+    },
+    {
+      "name": "local-vww-pinned",
+      "layout": "NCHW",
+      "source_bytes": 27648,
+      "source_sha256": "36f713b17ba312fbde4ce14e16d3db83dd7057f37ba059c76eda21b4181ba52f",
+      "packed_bytes": 64512,
+      "packed_sha256": "d1871c59386f59796672ff19f6ddda5af1f8fe88f9505f82407811fe8955e6d7",
+      "exact": true,
+      "median_us": 135.25
+    },
+    {
+      "name": "local-vww-stress",
+      "layout": "NCHW",
+      "source_bytes": 27648,
+      "source_sha256": "6bc2750f0f7644d3fdbade499feb315094ee9ca51e868f14c3d897d96fe13988",
+      "packed_bytes": 64512,
+      "packed_sha256": "e35253411dd7ad764623c89c52d9474cc50767c70945a8f0a874fdb38d09969c",
+      "exact": true,
+      "median_us": 134.9165
+    }
+  ]
+}

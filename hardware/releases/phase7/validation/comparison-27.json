@@ -1,0 +1,160 @@
+{
+  "models": {
+    "kws": {
+      "historical_sensitivity": {
+        "available_dma_ms": 1.419407407407407,
+        "new_bytes": 43288,
+        "non_dma_ms": 4.127037037037037,
+        "old_bytes": 37446,
+        "old_dma_ms": 1.448,
+        "substituted_dma_ms": 1.6739043956630881,
+        "total_ms": 5.800941432700125,
+        "within_budget": false
+      },
+      "peer_cycles": 4991800,
+      "peer_hz": 54000000,
+      "peer_ms": 6.162716049382716,
+      "peer_trials": 15,
+      "settings": {
+        "0": {
+          "dma_cycles": 10961,
+          "inputs": [
+            "original-kws-pinned",
+            "original-kws-1",
+            "original-kws-2",
+            "original-kws-3",
+            "original-kws-4"
+          ],
+          "margin_cycles": 27363,
+          "post_score_cycles": 569,
+          "reduction_percent": 26.44476942185183,
+          "score_cycles": 121822,
+          "score_ms": 4.511925925925926,
+          "total_cycles": 122391,
+          "total_ms": 4.533,
+          "within_budget": true,
+          "worst_total_cycles": 122391
+        },
+        "6063": {
+          "dma_cycles": 23202,
+          "inputs": [
+            "original-kws-pinned",
+            "original-kws-1",
+            "original-kws-2",
+            "original-kws-3",
+            "original-kws-4"
+          ],
+          "margin_cycles": 15122,
+          "post_score_cycles": 859,
+          "reduction_percent": 19.088104491365833,
+          "score_cycles": 133773,
+          "score_ms": 4.954555555555555,
+          "total_cycles": 134632,
+          "total_ms": 4.986370370370371,
+          "within_budget": true,
+          "worst_total_cycles": 134632
+        },
+        "sdram": {
+          "dma_cycles": 37626.2,
+          "inputs": [
+            "original-kws-pinned",
+            "original-kws-1",
+            "original-kws-2",
+            "original-kws-3",
+            "original-kws-4"
+          ],
+          "margin_cycles": 697.7999999999884,
+          "post_score_cycles": 1208.8000000000175,
+          "reduction_percent": 10.419367763131538,
+          "score_cycles": 147847.4,
+          "score_ms": 5.475829629629629,
+          "total_cycles": 149056.2,
+          "total_ms": 5.5206,
+          "within_budget": true,
+          "worst_total_cycles": 149060
+        }
+      },
+      "simulated_pass": true,
+      "slower_seed": "6063",
+      "target_cycles": 149754,
+      "target_ms": 5.546444444444445
+    },
+    "vww": {
+      "historical_sensitivity": {
+        "available_dma_ms": 7.299518518518518,
+        "new_bytes": 171356,
+        "non_dma_ms": 8.462666666666667,
+        "old_bytes": 212558,
+        "old_dma_ms": 8.314,
+        "substituted_dma_ms": 6.702423733757374,
+        "total_ms": 15.165090400424042,
+        "within_budget": true
+      },
+      "peer_cycles": 5674394,
+      "peer_hz": 54000000,
+      "peer_ms": 17.51356172839506,
+      "peer_trials": 6,
+      "settings": {
+        "0": {
+          "dma_cycles": 43275,
+          "inputs": [
+            "original-vww-pinned",
+            "original-vww-1",
+            "original-vww-2"
+          ],
+          "margin_cycles": 153812,
+          "post_score_cycles": 367,
+          "reduction_percent": 42.527713091477246,
+          "score_cycles": 271400,
+          "score_ms": 10.051851851851852,
+          "total_cycles": 271767,
+          "total_ms": 10.065444444444445,
+          "within_budget": true,
+          "worst_total_cycles": 271767
+        },
+        "6063": {
+          "dma_cycles": 87863,
+          "inputs": [
+            "original-vww-pinned",
+            "original-vww-1",
+            "original-vww-2"
+          ],
+          "margin_cycles": 109224,
+          "post_score_cycles": 661,
+          "reduction_percent": 33.09840663161564,
+          "score_cycles": 315694,
+          "score_ms": 11.692370370370371,
+          "total_cycles": 316355,
+          "total_ms": 11.716851851851851,
+          "within_budget": true,
+          "worst_total_cycles": 316355
+        },
+        "sdram": {
+          "dma_cycles": 148309,
+          "inputs": [
+            "original-vww-pinned",
+            "original-vww-1",
+            "original-vww-2"
+          ],
+          "margin_cycles": 48778,
+          "post_score_cycles": 1007,
+          "reduction_percent": 20.31550858118064,
+          "score_cycles": 375794,
+          "score_ms": 13.918296296296296,
+          "total_cycles": 376801,
+          "total_ms": 13.955592592592593,
+          "within_budget": true,
+          "worst_total_cycles": 376801
+        }
+      },
+      "simulated_pass": true,
+      "slower_seed": "6063",
+      "target_cycles": 425579,
+      "target_ms": 15.762205555555555
+    }
+  },
+  "physical_board": false,
+  "scope": "Device simulation through final probability write. Excludes host work.",
+  "simulated_pass": true,
+  "timer_hz": 27000000
+}

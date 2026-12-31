@@ -1,0 +1,33 @@
+{
+  "model": "vww",
+  "source_sha256": "597a384c8c2c8a1276f04702f25013b7838f2f814f1ca7c174d295b73e3d6b7b",
+  "physical_board": false,
+  "official_benchmark_certified": false,
+  "arithmetic": "Published INT8 parameters, single rounding, Q20 Softmax, first-index argmax",
+  "exact_dot_backend": "binary32 with prechecked integer bounds",
+  "population": 10961,
+  "inputs_sha256": "5464eb48da891719803165f91650f720859af94b24dd16b379f4276916004e5f",
+  "split": "Silicon Labs VWW archive complete first-10%-per-class validation partition",
+  "manifest_sha256": "3771b2689492a3e7b6b3a1a55619ef3d283005e89c5253280e82ee069e44372c",
+  "npz_sha256": "fc57a65876dae96143e22296c334e4a82cd3dba2b99b8299b28fc337d41fb2b0",
+  "checked_features": 10961,
+  "checked_all_layer_indices": [
+    0,
+    5480,
+    10960
+  ],
+  "checked_layers": 31,
+  "logits_correct": 9245,
+  "logits_accuracy": 0.8434449411550041,
+  "probability_correct": 9245,
+  "probability_accuracy": 0.8434449411550041,
+  "argmax_changes": 0,
+  "predictions_sha256": "fd39eb0d1fe22e8faf98410e47fc5107535ad454fee6a29f52aef0301c245a46",
+  "sources": {
+    "compiler/tflite_int8.py": "5bc601687e0551a78b5ba1e3f67d6b518f415303d144465d5ecd2f095f6704e5",
+    "compiler/integer_reference.py": "b42d259a19c1a9c4da19a057d12b863e85076e2b07ffac94f844f585f09d273e",
+    "compiler/quantization.py": "2541fd1c2e902c2a328e27a4b949df52b85bf47ab5f4f60ccf49ba9370ea590e",
+    "tools/phase7/softmax.py": "8d2464dde4a5a6b0f0ff3d4b0cf01ee16fef444335c4068d5af9ce04e1bba38a",
+    "tools/phase7/quality.py": "231060cc0d66444cda714f602af77a43e5ddd036075914f032c3179fdd73135d"
+  }
+}

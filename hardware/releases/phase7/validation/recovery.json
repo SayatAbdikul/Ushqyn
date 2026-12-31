@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "physical_board": false,
+  "engine": "fast",
+  "scope": "UART bridge with abstract RAM, one hard reset and three fault injections",
+  "sources": {
+    "rtl/v2/target_pkg.sv": "52e649f8911e92452cfef5cce9b1ad4e5dd75d20f4a725c67ee391fe75daae6e",
+    "rtl/v2/scratchpad.sv": "bfdab92e5f5f039e102b76fad82fe6a8df2d7f64d1b2cffd23cc677626654cd2",
+    "rtl/phase7/fast_dma.sv": "f43bd768cb6698dd6acecd6129027d603703b0be939424d0124cd11c25d80534",
+    "rtl/phase7/array.sv": "73c8ec9b1cb2084291daac0c55317902aed034c2ffec3f69492a0a7f7ae55ea1",
+    "rtl/phase7/post.sv": "d4c9769b63051f6af74ce25901c651be36bcdd2e03ca2cb4cc892a921757ec70",
+    "rtl/phase7/banks.sv": "0b843fb400907e3ee33e1de73d9b3ae65e994f13003b44fb44f0df20551136d4",
+    "rtl/phase7/issue.sv": "f32efe4dd8b1ee0f7aca4e477298b3269d41e65422e83fced2bfee39a7a453b0",
+    "rtl/phase7/fast_engine.sv": "d97a43f669ad47d1d5e637372863ead35815b3313f92cc987426918472012f1f",
+    "rtl/phase7/fast_core.sv": "5a41416ac60c69da81c91ddbc4b17ade02606b919262bd15a844c37ce55cab32",
+    "rtl/phase7/softmax.sv": "78a4026f388ba956c4b542bc3fc30a24a02e3069c8177a65570214e177258a28",
+    "rtl/phase7/fast_sequencer.sv": "e479e5d986feb1ddced632709d8f9d27a4a9c300697176cccd75b2236ccd7d83",
+    "rtl/phase7/fast_uart_command.sv": "095d575a7d5ca58edd7bf7c33811bbc3d7e71b16942881643d6b977755b36ef8",
+    "rtl/phase7/uart_burst_bridge.sv": "ef69feb8967c34a3196a9c2b62940d29f7384f7838fb4f40ef20591cc3e2c777",
+    "test/phase7/bridge.cpp": "50748e6ab1e0bcba5ffedae72966cdd310c1df11aba6fab1ea87219c369a6e89",
+    "test/phase7/recovery.cpp": "fdfb4b61623cf1eef62ee29a71ffd4d4891ddf0387435b7a2075b0670f09cab7",
+    "test/phase7/run_recovery.py": "7841be123944385e3fa07916f9ca270fbec679de0e828b12348cb359572379ea",
+    "tools/phase7/simulate_bridge.py": "d3479db9d6ae8b09613b12f13efdf1551a0669f6545a4ca5738f143077aa9b12",
+    "tools/phase7/program_limits.py": "5c9b5a45249ac95e0931bdc6e44f8c1e5281404d09307c495c1690492c16fdfd",
+    "tools/phase7/softmax.py": "8d2464dde4a5a6b0f0ff3d4b0cf01ee16fef444335c4068d5af9ce04e1bba38a"
+  },
+  "fixture": "original-kws-pinned",
+  "scores_hex": "f5fdeee9ede8ec3a07ddc507",
+  "probabilities_hex": "808080808080807f80808080",
+  "fixture_files": {
+    "payload.bin": "e6f0c598c11f2a13e5a83fee97be02637fc2945b5d7ebe76d780c79a48525742",
+    "commands.bin": "6ee609c942e579b61b2f70f2ce32ad633eb1d2c8a309af298e8636af61f0930d",
+    "input.bin": "d041a79c3e6f7fc613bf6c47abae1956ed5ccd18ae2eb7f4f4bf7e5f7fe394cf",
+    "checks.txt": "6e554bdd745291b10c6b86c23f3209f47b843b4c9ebb74b701277691246ca51e",
+    "output.bin": "2b98bd810cd479a01b01f9d202d509997a646ec3aee6d5dec0a66d25d9039bbd",
+    "probabilities.bin": "dd5cc90ce07fc0b286d3e9be372827ea0f83750b0c8c804ea28258cc6998dbeb"
+  },
+  "verilator": "Verilator 5.044 2026-01-01 rev vUNKNOWN-built20260101",
+  "baseline": {
+    "score_cycles": 133773,
+    "elapsed_cycles": 134632,
+    "engine_cycles": 111223,
+    "dma_cycles": 23202,
+    "overlap_cycles": 0,
+    "tensor_checks": 2,
+    "final_write_hold_cycles": 41
+  },
+  "stall_seed": 6063,
+  "executable_sha256": "08f4af3520c3f6911bbb1e1b3037416679894f8f923dbe5b64c2c32671ab95aa",
+  "results": [
+    {
+      "fault": "bad_opcode_read",
+      "hold_cycles": 217,
+      "sequence_error": 10,
+      "score_before_fault": 53,
+      "score_after_fault": 0,
+      "status_after_reset": 2,
+      "status_after_dma": 0,
+      "rerun": {
+        "score_cycles": 133773,
+        "elapsed_cycles": 134632,
+        "engine_cycles": 111223,
+        "dma_cycles": 23202,
+        "overlap_cycles": 0,
+        "tensor_checks": 2,
+        "final_write_hold_cycles": 41
+      }
+    },
+    {
+      "fault": "abort_read",
+      "hold_cycles": 369,
+      "sequence_error": 6,
+      "score_before_fault": 53,
+      "score_after_fault": 0,
+      "status_after_reset": 2,
+      "status_after_dma": 0,
+      "rerun": {
+        "score_cycles": 133773,
+        "elapsed_cycles": 134632,
+        "engine_cycles": 111223,
+        "dma_cycles": 23202,
+        "overlap_cycles": 0,
+        "tensor_checks": 2,
+        "final_write_hold_cycles": 41
+      }
+    },
+    {
+      "fault": "abort_write",
+      "hold_cycles": 77,
+      "sequence_error": 6,
+      "score_before_fault": 53,
+      "score_after_fault": 0,
+      "status_after_reset": 2,
+      "status_after_dma": 0,
+      "rerun": {
+        "score_cycles": 133773,
+        "elapsed_cycles": 134632,
+        "engine_cycles": 111223,
+        "dma_cycles": 23202,
+        "overlap_cycles": 0,
+        "tensor_checks": 2,
+        "final_write_hold_cycles": 41
+      }
+    }
+  ]
+}

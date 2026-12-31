@@ -1,0 +1,40 @@
+{
+  "model": "vww",
+  "kind": "local",
+  "source_sha256": "42090afcfdd84130b4e9c0b3fca8993b138f9509d620de2fe915c71adef893b7",
+  "calibration_sha256": "03dcc62a292a0b98e490026e50c1002a4b287e2910a5c54d89c894c22d5015d5",
+  "physical_board": false,
+  "official_benchmark_certified": false,
+  "population": 10961,
+  "split": "Silicon Labs VWW archive complete first-10%-per-class validation partition",
+  "manifest_sha256": "3771b2689492a3e7b6b3a1a55619ef3d283005e89c5253280e82ee069e44372c",
+  "npz_sha256": "fc57a65876dae96143e22296c334e4a82cd3dba2b99b8299b28fc337d41fb2b0",
+  "checked_features": 10961,
+  "arithmetic": "Local compact INT8 graph, single rounding, Q20 Softmax, first-index argmax",
+  "exact_dot_backend": "binary32 with prechecked integer bounds",
+  "checked_all_layer_indices": [
+    0,
+    5480,
+    10960
+  ],
+  "checked_layers": 58,
+  "inputs_sha256": "5464eb48da891719803165f91650f720859af94b24dd16b379f4276916004e5f",
+  "predictions_sha256": "30245df6252727a4f39debe7c103b69284a58d1be3345d7d794906f1ab72c9c5",
+  "logits_correct": 9239,
+  "logits_accuracy": 0.8428975458443573,
+  "probability_correct": 9239,
+  "probability_accuracy": 0.8428975458443573,
+  "argmax_changes": 0,
+  "matches_archived_logits_count": true,
+  "sources": {
+    "tools/phase7/local_models.py": "a81585b624d3bdf2e43986705988c92fa6b78580cc848e54a5becd47d50db932",
+    "tools/phase7/local_quality.py": "af917aaba44c2580ce469013e6e7c58000fd275673fed3010e582052b5ea3253",
+    "tools/phase7/quality.py": "231060cc0d66444cda714f602af77a43e5ddd036075914f032c3179fdd73135d",
+    "tools/phase7/softmax.py": "8d2464dde4a5a6b0f0ff3d4b0cf01ee16fef444335c4068d5af9ce04e1bba38a",
+    "tools/phase6/channel_compaction.py": "08f36f1e7ddf32fbe4429ffe388ef66fdfbe17066837ebb619cc2552fc18b9e8",
+    "tools/phase6/followup_graph.py": "df453314ec2362eaaf74b16311e806bf0730fb0fd939aa33ba39431ee5c048c4",
+    "compiler/integer_reference.py": "b42d259a19c1a9c4da19a057d12b863e85076e2b07ffac94f844f585f09d273e",
+    "compiler/quantization.py": "2541fd1c2e902c2a328e27a4b949df52b85bf47ab5f4f60ccf49ba9370ea590e",
+    "compiler/static_pipeline.py": "f6f4c5617e4b2ecaf536fdc9db457bfa4aa94192705031ad0f5126964c653b84"
+  }
+}

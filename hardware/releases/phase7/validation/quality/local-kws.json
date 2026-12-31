@@ -1,0 +1,40 @@
+{
+  "model": "kws",
+  "kind": "local",
+  "source_sha256": "074aacbdd17f488e7717e5ab2add811341569e71023d9b778ce472e27991d8de",
+  "calibration_sha256": "96d7614d7c9404ea42178caf54a286fa04ee0d72b6c02a01e011895573df1997",
+  "physical_board": false,
+  "official_benchmark_certified": false,
+  "population": 4890,
+  "split": "Speech Commands v2 canonical test",
+  "manifest_sha256": "074cc6a727403f026803e67c49e050f3e3dce0df46343f61b24c138846e12e9e",
+  "npz_sha256": "66f6b5cd75410e7b7b5d483dab8e48c363256822a066689fe895041c7941b8ac",
+  "checked_features": 4890,
+  "arithmetic": "Local compact INT8 graph, single rounding, Q20 Softmax, first-index argmax",
+  "exact_dot_backend": "binary32 with prechecked integer bounds",
+  "checked_all_layer_indices": [
+    0,
+    2445,
+    4889
+  ],
+  "checked_layers": 22,
+  "inputs_sha256": "77b5a04aa46db2fee1d16f1d4a222a993453c45a7d852e7939b135211f9e0a3e",
+  "predictions_sha256": "0790388da9233000f8511b348a12d2ddb092bca5922ae9fdc6d3d96caa2cbfae",
+  "logits_correct": 4514,
+  "logits_accuracy": 0.9231083844580777,
+  "probability_correct": 4514,
+  "probability_accuracy": 0.9231083844580777,
+  "argmax_changes": 0,
+  "matches_archived_logits_count": true,
+  "sources": {
+    "tools/phase7/local_models.py": "a81585b624d3bdf2e43986705988c92fa6b78580cc848e54a5becd47d50db932",
+    "tools/phase7/local_quality.py": "af917aaba44c2580ce469013e6e7c58000fd275673fed3010e582052b5ea3253",
+    "tools/phase7/quality.py": "231060cc0d66444cda714f602af77a43e5ddd036075914f032c3179fdd73135d",
+    "tools/phase7/softmax.py": "8d2464dde4a5a6b0f0ff3d4b0cf01ee16fef444335c4068d5af9ce04e1bba38a",
+    "tools/phase6/channel_compaction.py": "08f36f1e7ddf32fbe4429ffe388ef66fdfbe17066837ebb619cc2552fc18b9e8",
+    "tools/phase6/followup_graph.py": "df453314ec2362eaaf74b16311e806bf0730fb0fd939aa33ba39431ee5c048c4",
+    "compiler/integer_reference.py": "b42d259a19c1a9c4da19a057d12b863e85076e2b07ffac94f844f585f09d273e",
+    "compiler/quantization.py": "2541fd1c2e902c2a328e27a4b949df52b85bf47ab5f4f60ccf49ba9370ea590e",
+    "compiler/static_pipeline.py": "f6f4c5617e4b2ecaf536fdc9db457bfa4aa94192705031ad0f5126964c653b84"
+  }
+}

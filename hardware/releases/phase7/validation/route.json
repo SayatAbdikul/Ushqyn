@@ -1,0 +1,61 @@
+{
+  "Hold": 0,
+  "Setup": 0,
+  "bitstream_sha256": "a1e4a8c411e2bb1be479a212004d4478743db5fb1dbeae53656682caaf4acfa6",
+  "board_tested": false,
+  "clocks_mhz": [
+    [
+      "40.500",
+      "40.896"
+    ]
+  ],
+  "exit_code": 0,
+  "inputs": {
+    "hardware/phase4_sdram/bist.sdc": "6d8bbb0169f52a717de400a89fb3046edcd07ee3c16a0e2997a2aec7a1e56f6b",
+    "hardware/phase4_sdram/tiled_host.cst": "c643c6e072d3ce570a8bb87637845b250594ce095b33ae27a273e6afb748445d",
+    "hardware/phase7/clock40.tcl": "07dc900d4b2e9b24b864f55af4ee476298fe818f954052b298a3d907d5069ce0",
+    "hardware/phase7/host40.sv": "0d9df056d1adeecb15cd63e126cf8e2a3a1e5f7287633e7065c9fc03ea65dd13",
+    "hardware/phase7/pll40.v": "dad1233b4d94d3f3bbc550202faa092ba45bdb75f596bc0ff290250debe06c67",
+    "rtl/phase7/array.sv": "73c8ec9b1cb2084291daac0c55317902aed034c2ffec3f69492a0a7f7ae55ea1",
+    "rtl/phase7/banks.sv": "0b843fb400907e3ee33e1de73d9b3ae65e994f13003b44fb44f0df20551136d4",
+    "rtl/phase7/fast_core.sv": "5a41416ac60c69da81c91ddbc4b17ade02606b919262bd15a844c37ce55cab32",
+    "rtl/phase7/fast_dma.sv": "f43bd768cb6698dd6acecd6129027d603703b0be939424d0124cd11c25d80534",
+    "rtl/phase7/fast_engine.sv": "d97a43f669ad47d1d5e637372863ead35815b3313f92cc987426918472012f1f",
+    "rtl/phase7/fast_sequencer.sv": "e479e5d986feb1ddced632709d8f9d27a4a9c300697176cccd75b2236ccd7d83",
+    "rtl/phase7/fast_uart_command.sv": "095d575a7d5ca58edd7bf7c33811bbc3d7e71b16942881643d6b977755b36ef8",
+    "rtl/phase7/issue.sv": "f32efe4dd8b1ee0f7aca4e477298b3269d41e65422e83fced2bfee39a7a453b0",
+    "rtl/phase7/post.sv": "d4c9769b63051f6af74ce25901c651be36bcdd2e03ca2cb4cc892a921757ec70",
+    "rtl/phase7/softmax.sv": "78a4026f388ba956c4b542bc3fc30a24a02e3069c8177a65570214e177258a28",
+    "rtl/phase7/uart_burst_bridge.sv": "ef69feb8967c34a3196a9c2b62940d29f7384f7838fb4f40ef20591cc3e2c777",
+    "rtl/v2/hs_sdram_burst_port.sv": "3eb45a79185c09d822e2cb8398ce4cc2413478daa232a3178baa8c7e05859dc0",
+    "rtl/v2/scratchpad.sv": "bfdab92e5f5f039e102b76fad82fe6a8df2d7f64d1b2cffd23cc677626654cd2",
+    "rtl/v2/sdram_refresh.sv": "9b9bfb8c05011ce2d84e9838697ab65ec587dfb3310684d4c37b853e8dcb21ec",
+    "rtl/v2/target_pkg.sv": "52e649f8911e92452cfef5cce9b1ad4e5dd75d20f4a725c67ee391fe75daae6e",
+    "rtl/v2/uart_rx.sv": "4c5499b744202962204c4179b977e2e7fc6e4cc236250e12095d4c9d7681d337",
+    "rtl/v2/uart_tx.sv": "a3ace5523e30af83438478ad82f54a12fcd5aca07e38dbc4e3b46cc46f3af1f1",
+    "work/phase4/ip-generated/sdram_controller_hs.v": "3166bcfd473e7af6cbf80110ad952279c0209821dbbde4ee26d8a2d558dcee3d"
+  },
+  "resources": {
+    "BSRAM": [
+      40.0,
+      46.0
+    ],
+    "CLS": [
+      6914.0,
+      10368.0
+    ],
+    "DSP": [
+      18.5,
+      24.0
+    ],
+    "Logic": [
+      9698.0,
+      20736.0
+    ],
+    "Register": [
+      4684.0,
+      15915.0
+    ]
+  },
+  "status": "routed"
+}

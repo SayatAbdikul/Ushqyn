@@ -47,6 +47,9 @@ help:
 	@echo "  p6-selected-check   Verify selected 27 MHz sources, fixtures and image"
 	@echo "  p6-selected-native  Eight exact selected-release RTL runs (no board)"
 	@echo "  p6-selected-extract Extract the pinned image and local SDRAM IP"
+	@echo "  p7-check       Verify the Phase 7 image, inputs, timing and simulated targets"
+	@echo "  p7-extract     Extract the Phase 7 FPGA image and four loadable programs"
+	@echo "  p7-replay      Replay all 14 inputs in three simulated memory settings"
 	@echo "  heavy-test     Full MLP MNIST cocotb test (requires Verilator)"
 	@echo "                 Pass NUM_IMAGES=N to test N images (default: 2 here)."
 	@echo "  clean          Remove generated artifacts and caches"
@@ -101,6 +104,16 @@ p6-selected-check: p6-selected-extract
 
 p6-selected-native: p6-selected-extract
 	$(PYTHON) tools/phase6/selected_release.py native
+
+.PHONY: p7-check p7-extract p7-replay
+p7-check:
+	$(PYTHON) tools/phase7/release.py verify
+
+p7-extract:
+	$(PYTHON) tools/phase7/release.py materialize
+
+p7-replay:
+	$(PYTHON) tools/phase7/release.py replay
 
 .PHONY: p6-opt-fixtures p6-opt-native p6-opt-search p6-opt-audit
 p6-opt-fixtures:

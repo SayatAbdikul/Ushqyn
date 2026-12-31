@@ -12,6 +12,11 @@ image, source and fixture hashes, build recipe and fresh native validation.
 These measurements exclude host loading/readback and remain short-screen results.
 Full endurance, board energy and a new architectural contribution remain open.
 
+The [Phase 7 board test package](hardware/releases/phase7/README.md) adds a
+programmable 32-multiplier accelerator, original MLPerf Tiny models, both
+local models and hardware Softmax. Its timing and simulation results are
+separate from the physical Phase 6 measurements above.
+
 The earlier reset-corrected G3 on-chip release separately passed MLP → SmallCNN →
 MLP with 1,000 exact jobs per stage and a 10,000-image SmallCNN run. The Phase 4
 release established exact autonomous SDRAM execution of all 22 KWS and 58 VWW

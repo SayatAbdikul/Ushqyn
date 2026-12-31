@@ -1,0 +1,16 @@
+{
+  "model": "kws",
+  "tensorflow": "2.16.2",
+  "input_sha256": "fd8875a7e9e6304752b5fa26d4850408113684ce7e460099354ae36266b6f6f2",
+  "model_sha256": "aeea436800704fce17b17292e4412630ad856e9d777c044c64ef748a880bd0ae",
+  "quality_sha256": "979ebd4180ff71a7ce48cada0c72158a5d5ae379e09d5510aa6af95f291fb491",
+  "split": "Speech Commands v2 canonical test",
+  "population": 4890,
+  "tflite_correct": 4492,
+  "phase7_correct": 4492,
+  "max_code_error": 1,
+  "argmax_disagreements": 0,
+  "unequal_vectors": 26,
+  "physical_board": false,
+  "official_benchmark_certified": false
+}

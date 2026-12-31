@@ -1,0 +1,18 @@
+{
+  "bitstream_sha256": "a1e4a8c411e2bb1be479a212004d4478743db5fb1dbeae53656682caaf4acfa6",
+  "inventory_sha256": "3026b56fc300fd026504bb9d84b855d288f8cfb44e7d5d68a2352302940193ff",
+  "physical_board": false,
+  "runs": {
+    "bridge": {
+      "executable_sha256": "738a93e85d262f164a20f4605b90669ae7d45f0666c9ad290a351e047243ff95",
+      "matched_runs": 28,
+      "verilator": "Verilator 5.044 2026-01-01 rev vUNKNOWN-built20260101"
+    },
+    "memory": {
+      "executable_sha256": "99d979f0b4f096c0f5bcbbc7c29e557ee6d4c04beb745c6fa095e2c63541b997",
+      "matched_runs": 14,
+      "verilator": "Verilator 5.044 2026-01-01 rev vUNKNOWN-built20260101"
+    }
+  },
+  "scope": "Separate checkout, same FPGA image, models and inputs"
+}

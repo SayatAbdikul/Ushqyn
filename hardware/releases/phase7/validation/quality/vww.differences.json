@@ -1,0 +1,884 @@
+{
+  "model_sha256": "597a384c8c2c8a1276f04702f25013b7838f2f814f1ca7c174d295b73e3d6b7b",
+  "tensorflow": "2.16.2",
+  "input_sha256": "5464eb48da891719803165f91650f720859af94b24dd16b379f4276916004e5f",
+  "split": "Silicon Labs VWW archive complete first-10%-per-class validation partition",
+  "comparison_sha256": "85d141b5077d1d91150eef6751c185bfa91035e18fe4df9a170ac6cb34115068",
+  "script_sha256": "ba3c7055e2f49494c5ad73e3074e8124c5483d4e1eda777f37600e056cce607a",
+  "trace_model_sha256": "8964741aa05b6d86e5b79a5888dd90f2f47a7c73e51d79768d5d017fb4ac7ded",
+  "delegated_output_groups": [
+    [
+      84
+    ],
+    [
+      87
+    ]
+  ],
+  "trace_delegated_output_groups": [
+    [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84
+    ],
+    [
+      86,
+      87
+    ]
+  ],
+  "method": "Use unmodified TFLite outputs for full-split selection. Expose intermediate outputs only on an in-memory copy. Check the trace final vector against the original. Check integer replay against saved Phase 7 logits and probabilities. Indices start at zero. First index wins ties. The FP32 test changes only the weighted requantizers to a binary32 scale, multiplication and nearest-even rounding. The one-code test replaces only the first differing activation byte with its TFLite value, then continues with the original Phase 7 arithmetic.",
+  "interpretation": "The first fixed-point results lie just above a half-integer. Binary32 produces exact halves. Nearest-even rounding at these halves picks the lower integer. This explains the observed differences at the first affected activations. The comparison does not identify a specific delegate kernel.",
+  "checks": {
+    "tied_decisions": 3,
+    "first_one_code_differences": 3,
+    "fp32_matching_tensors": 93,
+    "traced_tensors": 93,
+    "one_code_tflite_matches": 3
+  },
+  "physical_board": false,
+  "official_benchmark_certified": false,
+  "population": 10961,
+  "tflite_correct": 9246,
+  "phase7_correct": 9245,
+  "max_code_error": 5,
+  "unequal_vectors": 86,
+  "argmax_disagreements": 3,
+  "cases": [
+    {
+      "index": 448,
+      "sample": "vww/non_person/COCO_train2014_000000007367.jpg",
+      "truth": 0,
+      "input_sha256": "c5477469145bf7c3184688fdeee00019f2ec9571ae8f09dc97f30ab9008a76c5",
+      "phase7": {
+        "logits": [
+          -4,
+          -3
+        ],
+        "probabilities": [
+          -1,
+          1
+        ],
+        "logits_tie": false,
+        "probability_tie": false,
+        "argmax": 1,
+        "correct": false
+      },
+      "tflite": {
+        "logits": [
+          -4,
+          -4
+        ],
+        "probabilities": [
+          0,
+          0
+        ],
+        "logits_tie": true,
+        "probability_tie": true,
+        "argmax": 0,
+        "correct": true
+      },
+      "fp32_test": {
+        "logits": [
+          -4,
+          -4
+        ],
+        "probabilities": [
+          0,
+          0
+        ],
+        "logits_tie": true,
+        "probability_tie": true,
+        "argmax": 0,
+        "correct": true
+      },
+      "one_code_test": {
+        "logits": [
+          -4,
+          -4
+        ],
+        "probabilities": [
+          0,
+          0
+        ],
+        "logits_tie": true,
+        "probability_tie": true,
+        "argmax": 0,
+        "correct": true
+      },
+      "first_difference": {
+        "operator_index": 10,
+        "operator": "CONV_2D",
+        "tensor": 68,
+        "coordinate": [
+          0,
+          5,
+          10,
+          28
+        ],
+        "unequal_codes": 1,
+        "accumulator": 18829,
+        "multiplier": 1182490426,
+        "shift": 39,
+        "fixed_product_over_denominator": 40.50000321722837,
+        "fp32_scaled": 40.5,
+        "output_zero_point": -128,
+        "phase7_code": -87,
+        "tflite_code": -88,
+        "fp32_nearest_even_code": -88
+      },
+      "layers": [
+        {
+          "tensor": 58,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 59,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 60,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 61,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 62,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 63,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 64,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 65,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 66,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 67,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 68,
+          "unequal": 1,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 69,
+          "unequal": 1,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 70,
+          "unequal": 6,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 71,
+          "unequal": 4,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 72,
+          "unequal": 11,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 73,
+          "unequal": 6,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 74,
+          "unequal": 8,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 75,
+          "unequal": 7,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 76,
+          "unequal": 17,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 77,
+          "unequal": 9,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 78,
+          "unequal": 18,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 79,
+          "unequal": 8,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 80,
+          "unequal": 26,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 81,
+          "unequal": 9,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 82,
+          "unequal": 26,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 83,
+          "unequal": 25,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 84,
+          "unequal": 21,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 85,
+          "unequal": 1,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 86,
+          "unequal": 1,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 87,
+          "unequal": 1,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 88,
+          "unequal": 2,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        }
+      ]
+    },
+    {
+      "index": 6591,
+      "sample": "vww/person/COCO_train2014_000000016015.jpg",
+      "truth": 1,
+      "input_sha256": "9502f5f0fe37f94d1d54d6d2bbac54e4197e53432b4d35772c6537860df039ca",
+      "phase7": {
+        "logits": [
+          -4,
+          -4
+        ],
+        "probabilities": [
+          0,
+          0
+        ],
+        "logits_tie": true,
+        "probability_tie": true,
+        "argmax": 0,
+        "correct": false
+      },
+      "tflite": {
+        "logits": [
+          -5,
+          -3
+        ],
+        "probabilities": [
+          -2,
+          2
+        ],
+        "logits_tie": false,
+        "probability_tie": false,
+        "argmax": 1,
+        "correct": true
+      },
+      "fp32_test": {
+        "logits": [
+          -5,
+          -3
+        ],
+        "probabilities": [
+          -2,
+          2
+        ],
+        "logits_tie": false,
+        "probability_tie": false,
+        "argmax": 1,
+        "correct": true
+      },
+      "one_code_test": {
+        "logits": [
+          -5,
+          -3
+        ],
+        "probabilities": [
+          -2,
+          2
+        ],
+        "logits_tie": false,
+        "probability_tie": false,
+        "argmax": 1,
+        "correct": true
+      },
+      "first_difference": {
+        "operator_index": 9,
+        "operator": "DEPTHWISE_CONV_2D",
+        "tensor": 67,
+        "coordinate": [
+          0,
+          10,
+          11,
+          60
+        ],
+        "unequal_codes": 1,
+        "accumulator": 7023,
+        "multiplier": 2054832766,
+        "shift": 38,
+        "fixed_product_over_denominator": 52.500001459040504,
+        "fp32_scaled": 52.5,
+        "output_zero_point": -128,
+        "phase7_code": -75,
+        "tflite_code": -76,
+        "fp32_nearest_even_code": -76
+      },
+      "layers": [
+        {
+          "tensor": 58,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 59,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 60,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 61,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 62,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 63,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 64,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 65,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 66,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 67,
+          "unequal": 1,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 68,
+          "unequal": 7,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 69,
+          "unequal": 2,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 70,
+          "unequal": 11,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 71,
+          "unequal": 15,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 72,
+          "unequal": 41,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 73,
+          "unequal": 38,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 74,
+          "unequal": 45,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 75,
+          "unequal": 46,
+          "max_abs": 3,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 76,
+          "unequal": 58,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 77,
+          "unequal": 36,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 78,
+          "unequal": 95,
+          "max_abs": 3,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 79,
+          "unequal": 61,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 80,
+          "unequal": 167,
+          "max_abs": 3,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 81,
+          "unequal": 40,
+          "max_abs": 3,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 82,
+          "unequal": 61,
+          "max_abs": 3,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 83,
+          "unequal": 41,
+          "max_abs": 3,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 84,
+          "unequal": 22,
+          "max_abs": 3,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 85,
+          "unequal": 5,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 86,
+          "unequal": 5,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 87,
+          "unequal": 2,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 88,
+          "unequal": 2,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        }
+      ]
+    },
+    {
+      "index": 8234,
+      "sample": "vww/person/COCO_train2014_000000041528.jpg",
+      "truth": 1,
+      "input_sha256": "1e7a6a4f270fbd906c1d0b9f80a337460bf15584aa0444bb078d993c671e1e42",
+      "phase7": {
+        "logits": [
+          -4,
+          -3
+        ],
+        "probabilities": [
+          -1,
+          1
+        ],
+        "logits_tie": false,
+        "probability_tie": false,
+        "argmax": 1,
+        "correct": true
+      },
+      "tflite": {
+        "logits": [
+          -4,
+          -4
+        ],
+        "probabilities": [
+          0,
+          0
+        ],
+        "logits_tie": true,
+        "probability_tie": true,
+        "argmax": 0,
+        "correct": false
+      },
+      "fp32_test": {
+        "logits": [
+          -4,
+          -4
+        ],
+        "probabilities": [
+          0,
+          0
+        ],
+        "logits_tie": true,
+        "probability_tie": true,
+        "argmax": 0,
+        "correct": false
+      },
+      "one_code_test": {
+        "logits": [
+          -4,
+          -4
+        ],
+        "probabilities": [
+          0,
+          0
+        ],
+        "logits_tie": true,
+        "probability_tie": true,
+        "argmax": 0,
+        "correct": false
+      },
+      "first_difference": {
+        "operator_index": 4,
+        "operator": "CONV_2D",
+        "tensor": 62,
+        "coordinate": [
+          0,
+          13,
+          14,
+          6
+        ],
+        "unequal_codes": 1,
+        "accumulator": 14624,
+        "multiplier": 2123988210,
+        "shift": 39,
+        "fixed_product_over_denominator": 56.50000017893035,
+        "fp32_scaled": 56.5,
+        "output_zero_point": -128,
+        "phase7_code": -71,
+        "tflite_code": -72,
+        "fp32_nearest_even_code": -72
+      },
+      "layers": [
+        {
+          "tensor": 58,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 59,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 60,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 61,
+          "unequal": 0,
+          "max_abs": 0,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 62,
+          "unequal": 1,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 63,
+          "unequal": 2,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 64,
+          "unequal": 12,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 65,
+          "unequal": 4,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 66,
+          "unequal": 19,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 67,
+          "unequal": 28,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 68,
+          "unequal": 66,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 69,
+          "unequal": 23,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 70,
+          "unequal": 75,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 71,
+          "unequal": 110,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 72,
+          "unequal": 148,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 73,
+          "unequal": 119,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 74,
+          "unequal": 129,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 75,
+          "unequal": 120,
+          "max_abs": 3,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 76,
+          "unequal": 160,
+          "max_abs": 3,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 77,
+          "unequal": 75,
+          "max_abs": 3,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 78,
+          "unequal": 167,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 79,
+          "unequal": 71,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 80,
+          "unequal": 205,
+          "max_abs": 3,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 81,
+          "unequal": 40,
+          "max_abs": 2,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 82,
+          "unequal": 69,
+          "max_abs": 3,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 83,
+          "unequal": 60,
+          "max_abs": 3,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 84,
+          "unequal": 30,
+          "max_abs": 6,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 85,
+          "unequal": 7,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 86,
+          "unequal": 7,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 87,
+          "unequal": 1,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        },
+        {
+          "tensor": 88,
+          "unequal": 2,
+          "max_abs": 1,
+          "fp32_unequal": 0
+        }
+      ]
+    }
+  ]
+}

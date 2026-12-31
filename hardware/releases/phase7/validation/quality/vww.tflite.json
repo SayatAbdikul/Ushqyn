@@ -1,0 +1,16 @@
+{
+  "model": "vww",
+  "tensorflow": "2.16.2",
+  "input_sha256": "5464eb48da891719803165f91650f720859af94b24dd16b379f4276916004e5f",
+  "model_sha256": "597a384c8c2c8a1276f04702f25013b7838f2f814f1ca7c174d295b73e3d6b7b",
+  "quality_sha256": "8fde737f94bb8e512b4e4bf247bb1613da1f3036501e5df9a79fc4388fc9dfa5",
+  "split": "Silicon Labs VWW archive complete first-10%-per-class validation partition",
+  "population": 10961,
+  "tflite_correct": 9246,
+  "phase7_correct": 9245,
+  "max_code_error": 5,
+  "argmax_disagreements": 3,
+  "unequal_vectors": 86,
+  "physical_board": false,
+  "official_benchmark_certified": false
+}

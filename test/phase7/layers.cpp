@@ -1,0 +1,86 @@
+// Non-driving monitor. run_layers.py adds one call to observe() immediately
+// before the active edge in a build-local copy of the ordinary bridge test.
+static void observe();
+#define main bridge_main
+#include "observed_bridge.inc"
+#undef main
+
+#define E(signal) dut.rootp->phase7_uart_burst_bridge__DOT__core__DOT__engine__DOT__##signal
+#define T(signal) dut.rootp->phase7_uart_burst_bridge__DOT__core__DOT__engine__DOT__tile__DOT__##signal
+
+struct Tile {
+    unsigned begin, pc, base, cycles, accepted, bank_retry, pipeline_wait, tag_wait;
+    unsigned array_wait, output_wait;
+    Bytes raw, writes, cfg;
+};
+static Tile tile;
+static bool active;
+static std::ofstream trace, data;
+
+static void observe() {
+    if (E(launch)) {
+        check(!active && !E(busy) && busy(),"unexpected engine launch");
+        active=true;
+        tile=Tile{};
+        tile.begin=busy_ticks;
+        tile.pc=dut.rootp->phase7_uart_burst_bridge__DOT__seq_index;
+        tile.base=E(out_base)*16;
+        for(unsigned i=0;i<16;i++) tile.cfg.push_back(E(cfg)[i/4]>>(8*(i%4)));
+        tile.cfg.push_back(E(out_base));
+        tile.cfg.push_back(E(out_base)>>8);
+        tile.cfg.push_back(E(zp));
+        tile.cfg.push_back(E(use_lut)+2*E(classifier));
+    }
+    if (E(busy)) {
+        check(active && !dut.dma_busy,"engine outside a serialized RUN");
+        tile.cycles++;
+        if (T(in_valid)) {
+            if (T(in_ready)) tile.accepted++;
+            else if (T(issue) && !T(final_read)) tile.bank_retry++;
+            else if (!T(read_step)) tile.pipeline_wait++;
+            else if (T(in_last) && T(tags)==2) tile.tag_wait++;
+            else check(false,"unclassified input stall");
+        }
+        tile.array_wait+=T(packed_valid) && !T(array_ready);
+        tile.output_wait+=T(out_valid) && !T(out_ready);
+        if (E(pending)) {
+            check(E(idx)==tile.raw.size()%16,"out-of-order scalar result");
+            tile.raw.push_back(E(raw));
+        }
+        check(T(mem_req)==E(emit_word),"missing or unexpected bank access");
+        if (E(emit_word)) {
+            unsigned offset=tile.base+tile.writes.size();
+            check(offset+4<=32768 && E(cursor)*4==offset &&
+                  T(mem_addr)*8==(offset&~7u) && T(mem_wr) &&
+                  T(mem_wstrb)==((offset&4)?0xf0:0x0f),"wrong output address or byte enables");
+            uint32_t word=T(mem_wdata)>>((offset&4)?32:0);
+            check(word==((uint32_t(E(value))<<24)|E(partial)),"bank write differs from result");
+            for(unsigned j=0;j<4;j++) tile.writes.push_back(word>>(8*j));
+        }
+    }
+    if (E(done)) {
+        check(active && !E(busy) && E(elapsed)==tile.cycles &&
+              tile.cycles+tile.begin+1==busy_ticks,"inconsistent RUN timing");
+        active=false;
+        for(auto bytes:{&tile.cfg,&tile.raw,&tile.writes})
+            data.write(reinterpret_cast<const char*>(bytes->data()),bytes->size());
+        trace<<"{\"pc\":"<<tile.pc<<",\"launch_cycle\":"<<tile.begin
+             <<",\"engine_cycles\":"<<tile.cycles<<",\"accepted_beats\":"<<tile.accepted
+             <<",\"bank_retry_cycles\":"<<tile.bank_retry<<",\"pipeline_wait_cycles\":"<<tile.pipeline_wait
+             <<",\"tag_wait_cycles\":"<<tile.tag_wait<<",\"array_wait_cycles\":"<<tile.array_wait
+             <<",\"output_wait_cycles\":"<<tile.output_wait<<",\"raw_bytes\":"<<tile.raw.size()
+             <<",\"write_bytes\":"<<tile.writes.size()<<"}\n";
+        check(bool(trace) && bool(data),"cannot save tile trace");
+    }
+}
+
+int main(int argc,char** argv) {
+    if(argc<5) return 1;
+    std::string prefix=argv[3];
+    trace.open(prefix+".tiles");
+    data.open(prefix+".bin",std::ios::binary);
+    int rc=bridge_main(argc,argv);
+    trace.close();
+    data.close();
+    return rc || active || !trace || !data;
+}

@@ -1,0 +1,33 @@
+{
+  "model": "kws",
+  "source_sha256": "aeea436800704fce17b17292e4412630ad856e9d777c044c64ef748a880bd0ae",
+  "physical_board": false,
+  "official_benchmark_certified": false,
+  "arithmetic": "Published INT8 parameters, single rounding, Q20 Softmax, first-index argmax",
+  "exact_dot_backend": "binary32 with prechecked integer bounds",
+  "population": 4890,
+  "inputs_sha256": "fd8875a7e9e6304752b5fa26d4850408113684ce7e460099354ae36266b6f6f2",
+  "split": "Speech Commands v2 canonical test",
+  "manifest_sha256": "074cc6a727403f026803e67c49e050f3e3dce0df46343f61b24c138846e12e9e",
+  "npz_sha256": "66f6b5cd75410e7b7b5d483dab8e48c363256822a066689fe895041c7941b8ac",
+  "checked_features": 4890,
+  "checked_all_layer_indices": [
+    0,
+    2445,
+    4889
+  ],
+  "checked_layers": 13,
+  "logits_correct": 4492,
+  "logits_accuracy": 0.9186094069529652,
+  "probability_correct": 4492,
+  "probability_accuracy": 0.9186094069529652,
+  "argmax_changes": 0,
+  "predictions_sha256": "d80b260627b6b269a661f8782e0da1de11a58755fc5ec7220650258d4da2723c",
+  "sources": {
+    "compiler/tflite_int8.py": "5bc601687e0551a78b5ba1e3f67d6b518f415303d144465d5ecd2f095f6704e5",
+    "compiler/integer_reference.py": "b42d259a19c1a9c4da19a057d12b863e85076e2b07ffac94f844f585f09d273e",
+    "compiler/quantization.py": "2541fd1c2e902c2a328e27a4b949df52b85bf47ab5f4f60ccf49ba9370ea590e",
+    "tools/phase7/softmax.py": "8d2464dde4a5a6b0f0ff3d4b0cf01ee16fef444335c4068d5af9ce04e1bba38a",
+    "tools/phase7/quality.py": "231060cc0d66444cda714f602af77a43e5ddd036075914f032c3179fdd73135d"
+  }
+}
