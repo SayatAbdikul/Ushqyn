@@ -1,0 +1,142 @@
+{
+  "delayed_case": "Extra 64/80 clocks per ACT and 8/10 per refresh at 54/67.5 MHz",
+  "models": {
+    "kws": {
+      "delayed_phase8": {
+        "clock_hz": 54000000,
+        "dma_cycles": 59165.4,
+        "engine_cycles": 96827,
+        "mean_cycles": 156199.4,
+        "post_score_ms": 0.038911111111110785,
+        "score_ms": 2.8536703703703705,
+        "total_ms": 2.8925814814814816,
+        "worst_ms": 2.8931666666666667
+      },
+      "delayed_phase9": {
+        "clock_hz": 67500000,
+        "dma_cycles": 68230.4,
+        "engine_cycles": 96827,
+        "mean_cycles": 133714.4,
+        "post_score_ms": 0.035339259259259174,
+        "score_ms": 1.945614814814815,
+        "total_ms": 1.980954074074074,
+        "worst_ms": 1.9812148148148148
+      },
+      "delayed_reduction_percent": 31.516049357423913,
+      "goal_ms": 1.8,
+      "inputs": [
+        "original-kws-pinned",
+        "original-kws-1",
+        "original-kws-2",
+        "original-kws-3",
+        "original-kws-4"
+      ],
+      "phase8": {
+        "clock_hz": 54000000,
+        "dma_cycles": 23095.8,
+        "engine_cycles": 96827,
+        "mean_cycles": 120129.8,
+        "post_score_ms": 0.018444444444444444,
+        "score_ms": 2.2061814814814813,
+        "total_ms": 2.224625925925926,
+        "worst_ms": 2.2247222222222223
+      },
+      "phase9": {
+        "clock_hz": 67500000,
+        "dma_cycles": 23246,
+        "engine_cycles": 96827,
+        "mean_cycles": 103421.8,
+        "overlap_cycles": 16798.2,
+        "post_score_ms": 0.014871111111111154,
+        "score_ms": 1.5173037037037036,
+        "total_ms": 1.5321748148148149,
+        "worst_ms": 1.5321925925925926
+      },
+      "phase9_same_clock": {
+        "clock_hz": 54000000,
+        "dma_cycles": 23261.8,
+        "engine_cycles": 96827,
+        "mean_cycles": 103427.2,
+        "post_score_ms": 0.01861111111111111,
+        "score_ms": 1.8967074074074075,
+        "total_ms": 1.9153185185185184,
+        "worst_ms": 1.9153518518518517
+      },
+      "reduction_percent": 31.126631360411817,
+      "same_clock_reduction_percent": 13.903794062755448,
+      "stretch_ms": 1.5572381481481479,
+      "within_goal": true,
+      "within_stretch": true
+    },
+    "vww": {
+      "delayed_phase8": {
+        "clock_hz": 54000000,
+        "dma_cycles": 288744,
+        "engine_cycles": 168505,
+        "mean_cycles": 458024,
+        "post_score_ms": 0.03508641975308678,
+        "score_ms": 8.44683950617284,
+        "total_ms": 8.481925925925927,
+        "worst_ms": 8.48461111111111
+      },
+      "delayed_phase9": {
+        "clock_hz": 67500000,
+        "dma_cycles": 290394.3333333333,
+        "engine_cycles": 160031,
+        "mean_cycles": 398547,
+        "post_score_ms": 0.03218271604938243,
+        "score_ms": 5.872217283950618,
+        "total_ms": 5.9044,
+        "worst_ms": 5.905466666666666
+      },
+      "delayed_reduction_percent": 30.388451260195982,
+      "goal_ms": 4.0,
+      "inputs": [
+        "original-vww-pinned",
+        "original-vww-1",
+        "original-vww-2"
+      ],
+      "phase8": {
+        "clock_hz": 54000000,
+        "dma_cycles": 114101.33333333333,
+        "engine_cycles": 168505,
+        "mean_cycles": 283381.3333333333,
+        "post_score_ms": 0.014574074074074074,
+        "score_ms": 5.233228395061728,
+        "total_ms": 5.247802469135802,
+        "worst_ms": 5.248907407407407
+      },
+      "phase9": {
+        "clock_hz": 67500000,
+        "dma_cycles": 99761,
+        "engine_cycles": 160031,
+        "mean_cycles": 233257,
+        "overlap_cycles": 27004,
+        "post_score_ms": 0.011733333333333333,
+        "score_ms": 3.443925925925926,
+        "total_ms": 3.455659259259259,
+        "worst_ms": 3.4564444444444447
+      },
+      "phase9_same_clock": {
+        "clock_hz": 54000000,
+        "dma_cycles": 99796,
+        "engine_cycles": 160031,
+        "mean_cycles": 233282,
+        "post_score_ms": 0.014648148148148148,
+        "score_ms": 4.3053888888888885,
+        "total_ms": 4.320037037037037,
+        "worst_ms": 4.321148148148148
+      },
+      "reduction_percent": 34.15035570444537,
+      "same_clock_reduction_percent": 17.679122595701436,
+      "stretch_ms": 3.6734617283950612,
+      "within_goal": true,
+      "within_stretch": true
+    }
+  },
+  "passed": true,
+  "physical_board": false,
+  "scope": "Burst SDRAM simulation through Softmax and write drain",
+  "tiles": 358,
+  "write_bytes": 1829912
+}

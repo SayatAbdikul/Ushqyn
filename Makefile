@@ -53,6 +53,9 @@ help:
 	@echo "  p8-check       Verify Phase 8 timing, outputs and both 30% latency targets"
 	@echo "  p8-extract     Prepare the 54 MHz image and broadcast-pooling programs"
 	@echo "  p8-replay      Replay Phase 8 RTL, memory controls and fault recovery"
+	@echo "  p9-check       Verify Phase 9 timing, both latency goals and the 30% reductions"
+	@echo "  p9-extract     Prepare the 67.5 MHz image and check the Phase 9 programs"
+	@echo "  p9-replay      Replay Phase 9 with burst memory, stalls and prefetch aborts"
 	@echo "  heavy-test     Full MLP MNIST cocotb test (requires Verilator)"
 	@echo "                 Pass NUM_IMAGES=N to test N images (default: 2 here)."
 	@echo "  clean          Remove generated artifacts and caches"
@@ -128,6 +131,18 @@ p8-extract:
 
 p8-replay:
 	$(PYTHON) tools/phase8/release.py replay
+
+.PHONY: p9-check p9-extract p9-replay
+p9-check:
+	$(PYTHON) tools/phase9/release.py check
+	$(PYTHON) -m unittest discover -s test/phase9
+
+p9-extract:
+	$(PYTHON) tools/phase9/release.py extract
+	$(PYTHON) tools/phase9/board.py
+
+p9-replay:
+	$(PYTHON) tools/phase9/release.py replay
 
 .PHONY: p6-opt-fixtures p6-opt-native p6-opt-search p6-opt-audit
 p6-opt-fixtures:

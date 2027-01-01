@@ -23,6 +23,13 @@ through Softmax fell to **2.225 ms KWS** and **5.248 ms VWW**. These are
 39.5% and 43.5% below the Phase 7 simulations on the same original inputs.
 Physical board testing is pending.
 
+The [Phase 9 board test package](hardware/releases/phase9/README.md) passes
+internal timing at 67.5 MHz. Mean simulated device latency through Softmax
+and the final write is **1.532 ms KWS** and **3.456 ms VWW** on the same
+original inputs. These are 31.13% and 34.15% below Phase 8. The design
+overlaps parameter loads with computation and retains more VWW data on-chip.
+Board validation is pending. Run `make p9-check` to verify the package offline.
+
 The earlier reset-corrected G3 on-chip release separately passed MLP → SmallCNN →
 MLP with 1,000 exact jobs per stage and a 10,000-image SmallCNN run. The Phase 4
 release established exact autonomous SDRAM execution of all 22 KWS and 58 VWW

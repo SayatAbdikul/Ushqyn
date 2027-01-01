@@ -1,0 +1,106 @@
+{
+  "baseline": {
+    "dma_cycles": 18816,
+    "elapsed_cycles": 102188,
+    "engine_cycles": 96827,
+    "final_write_hold_cycles": 41,
+    "overlap_cycles": 13602,
+    "score_cycles": 101352,
+    "tensor_checks": 2
+  },
+  "engine": "fast",
+  "executable_sha256": "286749aaa1141e94ac7980de80dbf38afd79a942038f58fae60c6f159f99300d",
+  "fixture": "original-kws-pinned",
+  "fixture_files": {
+    "checks.txt": "e7a2f8befff004288250a50204ddbd40df88a1fc2a1c1b3890f7c9bb4e9275be",
+    "commands.bin": "4be37026bc9601b0df4464c308f5912cee5f2bc82ac6ff02f7e908e77cef906f",
+    "input.bin": "d041a79c3e6f7fc613bf6c47abae1956ed5ccd18ae2eb7f4f4bf7e5f7fe394cf",
+    "output.bin": "2b98bd810cd479a01b01f9d202d509997a646ec3aee6d5dec0a66d25d9039bbd",
+    "payload.bin": "8959f4fdabcb35af19594ddb944454926a41329f9da5f67e68393c5d50e9b769",
+    "probabilities.bin": "dd5cc90ce07fc0b286d3e9be372827ea0f83750b0c8c804ea28258cc6998dbeb"
+  },
+  "physical_board": false,
+  "probabilities_hex": "808080808080807f80808080",
+  "results": [
+    {
+      "fault": "bad_opcode_read",
+      "hold_cycles": 219,
+      "rerun": {
+        "dma_cycles": 18816,
+        "elapsed_cycles": 102188,
+        "engine_cycles": 96827,
+        "final_write_hold_cycles": 41,
+        "overlap_cycles": 13602,
+        "score_cycles": 101352,
+        "tensor_checks": 2
+      },
+      "score_after_fault": 0,
+      "score_before_fault": 53,
+      "sequence_error": 10,
+      "status_after_dma": 0,
+      "status_after_reset": 2
+    },
+    {
+      "fault": "abort_read",
+      "hold_cycles": 373,
+      "rerun": {
+        "dma_cycles": 18816,
+        "elapsed_cycles": 102188,
+        "engine_cycles": 96827,
+        "final_write_hold_cycles": 41,
+        "overlap_cycles": 13602,
+        "score_cycles": 101352,
+        "tensor_checks": 2
+      },
+      "score_after_fault": 0,
+      "score_before_fault": 53,
+      "sequence_error": 6,
+      "status_after_dma": 0,
+      "status_after_reset": 2
+    },
+    {
+      "fault": "abort_write",
+      "hold_cycles": 77,
+      "rerun": {
+        "dma_cycles": 18816,
+        "elapsed_cycles": 102188,
+        "engine_cycles": 96827,
+        "final_write_hold_cycles": 41,
+        "overlap_cycles": 13602,
+        "score_cycles": 101352,
+        "tensor_checks": 2
+      },
+      "score_after_fault": 0,
+      "score_before_fault": 53,
+      "sequence_error": 6,
+      "status_after_dma": 0,
+      "status_after_reset": 2
+    }
+  ],
+  "scope": "UART bridge with abstract RAM, one hard reset and three fault injections",
+  "scores_hex": "f5fdeee9ede8ec3a07ddc507",
+  "sources": {
+    "rtl/phase7/post.sv": "d4c9769b63051f6af74ce25901c651be36bcdd2e03ca2cb4cc892a921757ec70",
+    "rtl/phase7/softmax.sv": "78a4026f388ba956c4b542bc3fc30a24a02e3069c8177a65570214e177258a28",
+    "rtl/phase8/array.sv": "9662a9c7ce55bb986979b02e59a5df70bd9aa37daea6fd738d4871ecdb8836e4",
+    "rtl/phase8/fast_dma.sv": "b5536123df10e703485a0e7858bbf968b32382c1be641a9e1bfaef83389de523",
+    "rtl/phase9/banks.sv": "1e1a1a57abf628916df15c3644ffb32b0490e380730afca0fb216b40ae5c0116",
+    "rtl/phase9/fast_core.sv": "b1620f8e89c5a230f2c63f72ef4cc4b835072c4414037ca35e0900f13e1e3016",
+    "rtl/phase9/fast_engine.sv": "745cb4d8113fe135ec3f6bdec877e8ba868853c9f32d2055f7f6afd6471bd0ae",
+    "rtl/phase9/fast_sequencer.sv": "a1b90df99b91a523e14da5e5c95246d10f5fde2abec53c80c045445252ac657a",
+    "rtl/phase9/fast_uart_command.sv": "ce69a64c6e3178e79908015d41cd8164ff68b3ed8e77c83eea3c8a213445505c",
+    "rtl/phase9/issue.sv": "9932ac123d2194d87b81b571d60406abbcf02550f3a1b4839b4364e28c1a61fb",
+    "rtl/phase9/uart_burst_bridge.sv": "ccc1632015faf54e95aa6fd8042b667c5a66d4831ff0eb18ec3499c0dfcb64a5",
+    "rtl/v2/scratchpad.sv": "bfdab92e5f5f039e102b76fad82fe6a8df2d7f64d1b2cffd23cc677626654cd2",
+    "rtl/v2/target_pkg.sv": "52e649f8911e92452cfef5cce9b1ad4e5dd75d20f4a725c67ee391fe75daae6e",
+    "test/phase7/bridge.cpp": "50748e6ab1e0bcba5ffedae72966cdd310c1df11aba6fab1ea87219c369a6e89",
+    "test/phase7/recovery.cpp": "fdfb4b61623cf1eef62ee29a71ffd4d4891ddf0387435b7a2075b0670f09cab7",
+    "test/phase7/run_recovery.py": "7841be123944385e3fa07916f9ca270fbec679de0e828b12348cb359572379ea",
+    "tools/phase7/program_limits.py": "5c9b5a45249ac95e0931bdc6e44f8c1e5281404d09307c495c1690492c16fdfd",
+    "tools/phase7/simulate_bridge.py": "d3479db9d6ae8b09613b12f13efdf1551a0669f6545a4ca5738f143077aa9b12",
+    "tools/phase7/softmax.py": "8d2464dde4a5a6b0f0ff3d4b0cf01ee16fef444335c4068d5af9ce04e1bba38a"
+  },
+  "stall_seed": 6063,
+  "status": "passed",
+  "verilator": "Verilator 5.044 2026-01-01 rev vUNKNOWN-built20260101"
+}
