@@ -38,6 +38,15 @@ latency through Softmax and the final write averages **0.920 ms KWS** and
 With extra controller delays, VWW takes 2.611 ms. Physical tests are
 pending. Run `make p10-check` for offline verification.
 
+The [Phase 11 board test package](hardware/releases/phase11/README.md) passes
+internal timing at 67.5 MHz. It reuses depthwise inputs, processes four
+output channels per clock and reduces VWW to 33 tiles. On the same
+original inputs, simulated latency through Softmax and the final write
+averages **0.7453 ms KWS** and **1.5731 ms VWW**. These are **18.99%**
+and **32.13%** below Phase 10. Both meet their absolute goals. VWW
+also meets the 30% target. With extra memory delays VWW takes 1.7204 ms.
+Board tests are pending. Run `make p11-check` for offline verification.
+
 The earlier reset-corrected G3 on-chip release separately passed MLP → SmallCNN →
 MLP with 1,000 exact jobs per stage and a 10,000-image SmallCNN run. The Phase 4
 release established exact autonomous SDRAM execution of all 22 KWS and 58 VWW
