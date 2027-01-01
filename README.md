@@ -65,6 +65,14 @@ and **13.18%** below Phase 12. Both models miss the absolute and 30%
 reduction goals. Board tests are pending. Run `make p13-check` to verify
 the image and programs offline.
 
+The [Phase 14 board test package](hardware/releases/phase14/README.md)
+passes internal timing at 72 MHz. It processes up to 64 output channels
+per sparse step and overlaps VWW image reads with computation. Simulated
+latency through hardware Softmax and the final write averages
+**0.4224 ms KWS** and **0.9432 ms VWW**. These are **7.71%**
+and **10.21%** below Phase 13. Both models miss the absolute and 30%
+targets. Board testing is pending. Run `make p14-check` for offline checks.
+
 The earlier reset-corrected G3 on-chip release separately passed MLP → SmallCNN →
 MLP with 1,000 exact jobs per stage and a 10,000-image SmallCNN run. The Phase 4
 release established exact autonomous SDRAM execution of all 22 KWS and 58 VWW

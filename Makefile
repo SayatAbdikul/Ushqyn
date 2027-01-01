@@ -62,6 +62,12 @@ help:
 	@echo "  p11-check      Verify Phase 11 timing, 64 multipliers and latency targets"
 	@echo "  p11-extract    Prepare the Phase 11 image and verify the programs offline"
 	@echo "  p11-replay     Replay Phase 11 RTL, memory checks and board client loopback"
+	@echo "  p14-check      Verify Phase 14 timing, exact outputs and latency reductions"
+	@echo "  p14-extract    Prepare the Phase 14 image and programs for the board"
+	@echo "  p14-replay     Repeat the seven simulations and compare their results"
+	@echo "  p14-simulate   Compile and run Phase 14 without a routed image"
+	@echo "  p14-goals      Require KWS <= 0.38 ms and VWW <= 0.82 ms"
+	@echo "  p14-stretch    Require both latencies to fall by 30% from Phase 13"
 	@echo "  heavy-test     Full MLP MNIST cocotb test (requires Verilator)"
 	@echo "                 Pass NUM_IMAGES=N to test N images (default: 2 here)."
 	@echo "  clean          Remove generated artifacts and caches"
@@ -206,6 +212,27 @@ p13-goals:
 
 p13-stretch:
 	$(PYTHON) tools/phase13/release.py check --require-stretch
+
+.PHONY: p14-check p14-extract p14-replay p14-simulate p14-goals p14-stretch
+p14-simulate:
+	$(PYTHON) tools/phase14/release.py simulate
+
+p14-check:
+	$(PYTHON) tools/phase14/release.py check
+	$(PYTHON) -m unittest discover -s test/phase14
+
+p14-extract:
+	$(PYTHON) tools/phase14/release.py extract
+	$(PYTHON) tools/phase14/board.py
+
+p14-replay:
+	$(PYTHON) tools/phase14/release.py replay
+
+p14-goals:
+	$(PYTHON) tools/phase14/release.py check --require-goals
+
+p14-stretch:
+	$(PYTHON) tools/phase14/release.py check --require-stretch
 
 .PHONY: p6-opt-fixtures p6-opt-native p6-opt-search p6-opt-audit
 p6-opt-fixtures:
