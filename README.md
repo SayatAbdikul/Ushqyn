@@ -56,6 +56,15 @@ absolute and 50% reduction goals. The 75 MHz build has almost no timing
 margin. A 67.5 MHz fallback is included. Board tests are pending.
 Run `make p12-check` to verify both images offline.
 
+The [Phase 13 board test package](hardware/releases/phase13/README.md)
+uses 64 multipliers to process two pixels and 32 output channels per
+sparse step. It also reconstructs input windows on the FPGA. At 75 MHz,
+simulated device latency through Softmax and the last write averages
+**0.4577 ms KWS** and **1.0504 ms VWW**. These times are **13.97%**
+and **13.18%** below Phase 12. Both models miss the absolute and 30%
+reduction goals. Board tests are pending. Run `make p13-check` to verify
+the image and programs offline.
+
 The earlier reset-corrected G3 on-chip release separately passed MLP → SmallCNN →
 MLP with 1,000 exact jobs per stage and a 10,000-image SmallCNN run. The Phase 4
 release established exact autonomous SDRAM execution of all 22 KWS and 58 VWW

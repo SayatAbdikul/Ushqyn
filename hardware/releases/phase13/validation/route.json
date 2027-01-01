@@ -1,0 +1,62 @@
+{
+  "Hold": 0,
+  "Setup": 0,
+  "bitstream_sha256": "a48f6c1d044f910a4bd596500eaf02b05a7fb7ddfdb016dd2fc1af9ead7d8c5b",
+  "board_tested": false,
+  "clocks_mhz": [
+    [
+      "75.000",
+      "75.058"
+    ]
+  ],
+  "exit_code": 0,
+  "inputs": {
+    "hardware/phase12/host75.sv": "e9e70d683020cd7ec9359fbeaf29f5fe8b71f4f1c61f47602973f7a55d56d5e7",
+    "hardware/phase12/pll75.v": "9b2e63693017e35d223f741aeba7d8181eb9cfbb7b745a7d629e3104f21c15bb",
+    "hardware/phase13/windows75.tcl": "049e318f98018e5131dcffa4d6de599d6110c0d6b856e584db22a7bca5b7b884",
+    "hardware/phase4_sdram/bist.sdc": "6d8bbb0169f52a717de400a89fb3046edcd07ee3c16a0e2997a2aec7a1e56f6b",
+    "hardware/phase4_sdram/tiled_host.cst": "c643c6e072d3ce570a8bb87637845b250594ce095b33ae27a273e6afb748445d",
+    "rtl/phase10/fast_dma.sv": "a5b1ad43f515406b2f29c1812a8707e008df02478990c30d33b85b1ca50178b6",
+    "rtl/phase10/hs_sdram_burst_port.sv": "125fb176088ba455642536be5bf87225bf006136da735ee14e3f2cd72db2e8a9",
+    "rtl/phase11/fast_core.sv": "ee7ee27f5f4d19ae09c6d1cb63747f0ba4975b7a3232d1b017238c86d76da14f",
+    "rtl/phase12/fast_uart_command.sv": "6186aee580f546d1870fa59a34ef503c637638b863953fcd9bb313c88957369b",
+    "rtl/phase12/post.sv": "43454013b83c3effd06607c0c9f19f11a2561f2420d7d23e22b7cae61c389cfe",
+    "rtl/phase13/array.sv": "a725fc9ad2ad7c2c6c762cd2f52ed2248080bff383cb9969981df3e87ab395c9",
+    "rtl/phase13/fast_engine.sv": "c48f073697b68d4250eb75cfb15adcb32af0691a5f78a1c25f7a12396db8e156",
+    "rtl/phase13/gather.sv": "bf4aa369335852f53b9788c39ed21e3f0bcec986fb3b7a0cde13d254541187ae",
+    "rtl/phase13/issue.sv": "b4b6b5e37f58d12b33fe428a784803e8bc4451c9c168d0b3cb8fc6738248cec8",
+    "rtl/phase13/rows.sv": "1306fabe1fecd3b558137875542afac711b5d29aa0e9891a461d04e45d593262",
+    "rtl/phase7/softmax.sv": "78a4026f388ba956c4b542bc3fc30a24a02e3069c8177a65570214e177258a28",
+    "rtl/phase9/fast_sequencer.sv": "a1b90df99b91a523e14da5e5c95246d10f5fde2abec53c80c045445252ac657a",
+    "rtl/phase9/uart_burst_bridge.sv": "ccc1632015faf54e95aa6fd8042b667c5a66d4831ff0eb18ec3499c0dfcb64a5",
+    "rtl/v2/scratchpad.sv": "bfdab92e5f5f039e102b76fad82fe6a8df2d7f64d1b2cffd23cc677626654cd2",
+    "rtl/v2/sdram_refresh.sv": "9b9bfb8c05011ce2d84e9838697ab65ec587dfb3310684d4c37b853e8dcb21ec",
+    "rtl/v2/target_pkg.sv": "52e649f8911e92452cfef5cce9b1ad4e5dd75d20f4a725c67ee391fe75daae6e",
+    "rtl/v2/uart_rx.sv": "4c5499b744202962204c4179b977e2e7fc6e4cc236250e12095d4c9d7681d337",
+    "rtl/v2/uart_tx.sv": "a3ace5523e30af83438478ad82f54a12fcd5aca07e38dbc4e3b46cc46f3af1f1",
+    "work/phase4/ip-generated/sdram_controller_hs.v": "3166bcfd473e7af6cbf80110ad952279c0209821dbbde4ee26d8a2d558dcee3d"
+  },
+  "resources": {
+    "BSRAM": [
+      46.0,
+      46.0
+    ],
+    "CLS": [
+      9444.0,
+      10368.0
+    ],
+    "DSP": [
+      24.0,
+      24.0
+    ],
+    "Logic": [
+      17479.0,
+      20736.0
+    ],
+    "Register": [
+      8073.0,
+      15915.0
+    ]
+  },
+  "status": "routed"
+}

@@ -189,6 +189,24 @@ p12-extract:
 p12-replay:
 	$(PYTHON) tools/phase12/release.py replay
 
+.PHONY: p13-check p13-extract p13-replay p13-goals p13-stretch
+p13-check:
+	$(PYTHON) tools/phase13/release.py check
+	$(PYTHON) -m unittest discover -s test/phase13
+
+p13-extract:
+	$(PYTHON) tools/phase13/release.py extract
+	$(PYTHON) tools/phase13/board.py
+
+p13-replay:
+	$(PYTHON) tools/phase13/release.py replay
+
+p13-goals:
+	$(PYTHON) tools/phase13/release.py check --require-goals
+
+p13-stretch:
+	$(PYTHON) tools/phase13/release.py check --require-stretch
+
 .PHONY: p6-opt-fixtures p6-opt-native p6-opt-search p6-opt-audit
 p6-opt-fixtures:
 	$(PYTHON) tools/phase6/prepare_native.py
