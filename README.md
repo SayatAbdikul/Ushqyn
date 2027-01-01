@@ -47,6 +47,15 @@ and **32.13%** below Phase 10. Both meet their absolute goals. VWW
 also meets the 30% target. With extra memory delays VWW takes 1.7204 ms.
 Board tests are pending. Run `make p11-check` for offline verification.
 
+The [Phase 12 board test package](hardware/releases/phase12/README.md) passes
+internal timing at 75 MHz. It skips zero KWS inputs in pairs, reuses VWW
+image data and removes constant channels. Simulated latency through Softmax
+and final write drain averages **0.5320 ms KWS** and **1.2099 ms VWW**.
+These times are **28.61%** and **23.09%** below Phase 11. Both miss the
+absolute and 50% reduction goals. The 75 MHz build has almost no timing
+margin. A 67.5 MHz fallback is included. Board tests are pending.
+Run `make p12-check` to verify both images offline.
+
 The earlier reset-corrected G3 on-chip release separately passed MLP → SmallCNN →
 MLP with 1,000 exact jobs per stage and a 10,000-image SmallCNN run. The Phase 4
 release established exact autonomous SDRAM execution of all 22 KWS and 58 VWW

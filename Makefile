@@ -174,6 +174,21 @@ p11-extract:
 p11-replay:
 	$(PYTHON) tools/phase11/release.py replay
 
+.PHONY: p12-check p12-extract p12-replay
+p12-check:
+	$(PYTHON) tools/phase12/release.py check
+	$(PYTHON) tools/phase12/release.py check --fallback
+	$(PYTHON) -m unittest discover -s test/phase12
+
+p12-extract:
+	$(PYTHON) tools/phase12/release.py extract
+	$(PYTHON) tools/phase12/board.py
+	$(PYTHON) tools/phase12/release.py extract --fallback
+	$(PYTHON) tools/phase12/board.py --fallback
+
+p12-replay:
+	$(PYTHON) tools/phase12/release.py replay
+
 .PHONY: p6-opt-fixtures p6-opt-native p6-opt-search p6-opt-audit
 p6-opt-fixtures:
 	$(PYTHON) tools/phase6/prepare_native.py
