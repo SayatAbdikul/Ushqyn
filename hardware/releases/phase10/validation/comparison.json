@@ -1,0 +1,159 @@
+{
+  "control": "Phase 10 with DMA read hint masked to force 64-byte reads",
+  "delayed_case": "Extra 80 clocks per ACT and 10 per refresh at 67.5 MHz",
+  "models": {
+    "kws": {
+      "delayed_phase10": {
+        "clock_hz": 67500000,
+        "dma_cycles": 16825.6,
+        "engine_cycles": 58891,
+        "mean_cycles": 63653.8,
+        "overlap_cycles": 12209.8,
+        "post_score_ms": 0.01322666666666671,
+        "read_bursts": 69,
+        "score_ms": 0.9297925925925926,
+        "total_ms": 0.9430192592592592,
+        "worst_ms": 0.9430962962962963
+      },
+      "delayed_phase9": {
+        "clock_hz": 67500000,
+        "dma_cycles": 68230.4,
+        "engine_cycles": 96827,
+        "mean_cycles": 133714.4,
+        "overlap_cycles": 31482,
+        "post_score_ms": 0.035339259259259174,
+        "read_bursts": 551,
+        "score_ms": 1.945614814814815,
+        "total_ms": 1.980954074074074,
+        "worst_ms": 1.9812148148148148
+      },
+      "delayed_reduction_percent": 52.395703080595666,
+      "goal_ms": 0.95,
+      "inputs": [
+        "original-kws-pinned",
+        "original-kws-1",
+        "original-kws-2",
+        "original-kws-3",
+        "original-kws-4"
+      ],
+      "phase10": {
+        "clock_hz": 67500000,
+        "dma_cycles": 11035,
+        "engine_cycles": 58891,
+        "mean_cycles": 62101.2,
+        "overlap_cycles": 7971.8,
+        "post_score_ms": 0.00962962962962963,
+        "read_bursts": 69,
+        "score_ms": 0.9103881481481482,
+        "total_ms": 0.9200177777777778,
+        "worst_ms": 0.9200444444444444
+      },
+      "phase9": {
+        "clock_hz": 67500000,
+        "dma_cycles": 23246,
+        "engine_cycles": 96827,
+        "mean_cycles": 103421.8,
+        "overlap_cycles": 16798.2,
+        "post_score_ms": 0.014871111111111154,
+        "read_bursts": 551,
+        "score_ms": 1.5173037037037036,
+        "total_ms": 1.5321748148148149,
+        "worst_ms": 1.5321925925925926
+      },
+      "reduction_percent": 39.9534720919574,
+      "single_line": {
+        "clock_hz": 67500000,
+        "dma_cycles": 23144.6,
+        "engine_cycles": 58891,
+        "mean_cycles": 65482.2,
+        "overlap_cycles": 16700.4,
+        "post_score_ms": 0.015167407407407341,
+        "read_bursts": 552,
+        "score_ms": 0.9549392592592593,
+        "total_ms": 0.9701066666666667,
+        "worst_ms": 0.9701333333333333
+      },
+      "stretch_ms": 1.0725223703703703,
+      "within_goal": true,
+      "within_stretch": true
+    },
+    "vww": {
+      "delayed_phase10": {
+        "clock_hz": 67500000,
+        "dma_cycles": 79812.66666666667,
+        "engine_cycles": 123472,
+        "mean_cycles": 176269.33333333334,
+        "overlap_cycles": 27490.333333333332,
+        "post_score_ms": 0.010133333333333333,
+        "read_bursts": 279,
+        "score_ms": 2.601264197530864,
+        "total_ms": 2.6113975308641977,
+        "worst_ms": 2.611911111111111
+      },
+      "delayed_phase9": {
+        "clock_hz": 67500000,
+        "dma_cycles": 290394.3333333333,
+        "engine_cycles": 160031,
+        "mean_cycles": 398547,
+        "overlap_cycles": 52333.333333333336,
+        "post_score_ms": 0.03218271604938243,
+        "read_bursts": 2256,
+        "score_ms": 5.872217283950618,
+        "total_ms": 5.9044,
+        "worst_ms": 5.905466666666666
+      },
+      "delayed_reduction_percent": 55.7720084874975,
+      "goal_ms": 2.5,
+      "inputs": [
+        "original-vww-pinned",
+        "original-vww-1",
+        "original-vww-2"
+      ],
+      "phase10": {
+        "clock_hz": 67500000,
+        "dma_cycles": 49623.666666666664,
+        "engine_cycles": 123472,
+        "mean_cycles": 156456.66666666666,
+        "overlap_cycles": 17128,
+        "post_score_ms": 0.006577777777777778,
+        "read_bursts": 279,
+        "score_ms": 2.3112987654320984,
+        "total_ms": 2.3178765432098762,
+        "worst_ms": 2.3185333333333333
+      },
+      "phase9": {
+        "clock_hz": 67500000,
+        "dma_cycles": 99761,
+        "engine_cycles": 160031,
+        "mean_cycles": 233257,
+        "overlap_cycles": 27004,
+        "post_score_ms": 0.011733333333333333,
+        "read_bursts": 2256,
+        "score_ms": 3.443925925925926,
+        "total_ms": 3.455659259259259,
+        "worst_ms": 3.4564444444444447
+      },
+      "reduction_percent": 32.92519981536818,
+      "single_line": {
+        "clock_hz": 67500000,
+        "dma_cycles": 99279,
+        "engine_cycles": 123472,
+        "mean_cycles": 196882,
+        "overlap_cycles": 26336,
+        "post_score_ms": 0.012162962962962962,
+        "read_bursts": 2257,
+        "score_ms": 2.9046074074074073,
+        "total_ms": 2.9167703703703705,
+        "worst_ms": 2.9171703703703704
+      },
+      "stretch_ms": 2.4189614814814813,
+      "within_goal": true,
+      "within_stretch": true
+    }
+  },
+  "passed": true,
+  "physical_board": false,
+  "scope": "Burst SDRAM simulation through Softmax and write drain",
+  "tiles": 358,
+  "write_bytes": 1829912
+}

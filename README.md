@@ -30,6 +30,14 @@ original inputs. These are 31.13% and 34.15% below Phase 8. The design
 overlaps parameter loads with computation and retains more VWW data on-chip.
 Board validation is pending. Run `make p9-check` to verify the package offline.
 
+The [Phase 10 board test package](hardware/releases/phase10/README.md) uses
+64 signed INT8 multipliers and reads up to 1 KiB per SDRAM burst. It passes
+internal timing at 67.5 MHz. On the same original programs, simulated
+latency through Softmax and the final write averages **0.920 ms KWS** and
+**2.318 ms VWW**. These are **39.95%** and **32.93%** below Phase 9.
+With extra controller delays, VWW takes 2.611 ms. Physical tests are
+pending. Run `make p10-check` for offline verification.
+
 The earlier reset-corrected G3 on-chip release separately passed MLP → SmallCNN →
 MLP with 1,000 exact jobs per stage and a 10,000-image SmallCNN run. The Phase 4
 release established exact autonomous SDRAM execution of all 22 KWS and 58 VWW
