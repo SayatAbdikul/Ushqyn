@@ -1,0 +1,339 @@
+{
+  "clock_hz": 72000000,
+  "cold_goals_met": false,
+  "cold_stretch_met": false,
+  "goals_met": false,
+  "models": {
+    "kws": {
+      "inputs": [
+        "original-kws-pinned",
+        "original-kws-1",
+        "original-kws-2",
+        "original-kws-3",
+        "original-kws-4"
+      ],
+      "memory": {
+        "cold": {
+          "control_cycles": 78.99999999999773,
+          "engine_cycles": 28395.2,
+          "exposed_dma_cycles": 1616.4,
+          "goal_ms": 0.4,
+          "mean_cycles": 30090.6,
+          "reduction_percent": 1.055518289073909,
+          "runs": 5,
+          "score_cycles": 29379.6,
+          "score_ms": 0.40805,
+          "stretch_ms": 0.395,
+          "tail_ms": 0.009875,
+          "total_ms": 0.417925,
+          "within_goal": false,
+          "within_stretch": false
+        },
+        "control": {
+          "control_cycles": 144.99999999999773,
+          "engine_cycles": 28579.2,
+          "exposed_dma_cycles": 1687.4,
+          "mean_cycles": 30411.6,
+          "runs": 5,
+          "score_cycles": 29644,
+          "score_ms": 0.4117222222222222,
+          "tail_ms": 0.010661111111111092,
+          "total_ms": 0.42238333333333333
+        },
+        "prime": {
+          "control_cycles": 79,
+          "engine_cycles": 28869,
+          "exposed_dma_cycles": 1619,
+          "mean_cycles": 30567,
+          "runs": 1,
+          "score_cycles": 29856,
+          "score_ms": 0.4146666666666667,
+          "tail_ms": 0.009875,
+          "total_ms": 0.42454166666666665
+        },
+        "repeat_control": {
+          "control_cycles": 145.0,
+          "engine_cycles": 28579.2,
+          "exposed_dma_cycles": 1688,
+          "mean_cycles": 30412.2,
+          "runs": 5,
+          "score_cycles": 29644.6,
+          "score_ms": 0.41173055555555554,
+          "tail_ms": 0.010661111111111142,
+          "total_ms": 0.42239166666666667
+        },
+        "repeat_control_prime": {
+          "control_cycles": 145,
+          "engine_cycles": 29053,
+          "exposed_dma_cycles": 1685,
+          "mean_cycles": 30883,
+          "runs": 1,
+          "score_cycles": 30116,
+          "score_ms": 0.4182777777777778,
+          "tail_ms": 0.010652777777777778,
+          "total_ms": 0.42893055555555554
+        },
+        "warm": {
+          "control_cycles": 75.0,
+          "engine_cycles": 28395.2,
+          "exposed_dma_cycles": 582,
+          "goal_ms": 0.4,
+          "mean_cycles": 29052.2,
+          "reduction_percent": 4.471889570632836,
+          "runs": 5,
+          "score_cycles": 28626.2,
+          "score_ms": 0.3975861111111111,
+          "stretch_ms": 0.395,
+          "tail_ms": 0.005916666666666666,
+          "total_ms": 0.40350277777777777,
+          "within_goal": false,
+          "within_stretch": false
+        }
+      },
+      "slow": {
+        "cold": {
+          "control_cycles": 78.99999999999864,
+          "engine_cycles": 28395.2,
+          "exposed_dma_cycles": 2309.6,
+          "goal_ms": 0.4,
+          "mean_cycles": 30783.8,
+          "reduction_percent": 1.2725861593426702,
+          "runs": 5,
+          "score_cycles": 29912.8,
+          "score_ms": 0.4154555555555556,
+          "stretch_ms": 0.395,
+          "tail_ms": 0.012097222222222223,
+          "total_ms": 0.4275527777777778,
+          "within_goal": false,
+          "within_stretch": false
+        },
+        "control": {
+          "control_cycles": 138.99999999999773,
+          "engine_cycles": 28579.2,
+          "exposed_dma_cycles": 2462.4,
+          "mean_cycles": 31180.6,
+          "runs": 5,
+          "score_cycles": 30173.6,
+          "score_ms": 0.41907777777777777,
+          "tail_ms": 0.01398611111111111,
+          "total_ms": 0.4330638888888889
+        },
+        "prime": {
+          "control_cycles": 81,
+          "engine_cycles": 28869,
+          "exposed_dma_cycles": 2378,
+          "mean_cycles": 31328,
+          "runs": 1,
+          "score_cycles": 30457,
+          "score_ms": 0.4230138888888889,
+          "tail_ms": 0.012097222222222223,
+          "total_ms": 0.4351111111111111
+        },
+        "repeat_control": {
+          "control_cycles": 138.99999999999864,
+          "engine_cycles": 28579.2,
+          "exposed_dma_cycles": 2458.6,
+          "mean_cycles": 31176.8,
+          "runs": 5,
+          "score_cycles": 30169.8,
+          "score_ms": 0.419025,
+          "tail_ms": 0.01398611111111111,
+          "total_ms": 0.4330111111111111
+        },
+        "repeat_control_prime": {
+          "control_cycles": 139,
+          "engine_cycles": 29053,
+          "exposed_dma_cycles": 2478,
+          "mean_cycles": 31670,
+          "runs": 1,
+          "score_cycles": 30663,
+          "score_ms": 0.425875,
+          "tail_ms": 0.01398611111111111,
+          "total_ms": 0.4398611111111111
+        },
+        "warm": {
+          "control_cycles": 76.99999999999773,
+          "engine_cycles": 28395.2,
+          "exposed_dma_cycles": 1052.4,
+          "goal_ms": 0.4,
+          "mean_cycles": 29524.6,
+          "reduction_percent": 5.2994534397372455,
+          "runs": 5,
+          "score_cycles": 29018.6,
+          "score_ms": 0.4030361111111111,
+          "stretch_ms": 0.395,
+          "tail_ms": 0.007027777777777778,
+          "total_ms": 0.4100638888888889,
+          "within_goal": false,
+          "within_stretch": false
+        }
+      }
+    },
+    "vww": {
+      "inputs": [
+        "original-vww-pinned",
+        "original-vww-1",
+        "original-vww-2"
+      ],
+      "memory": {
+        "cold": {
+          "control_cycles": 179,
+          "engine_cycles": 65017,
+          "exposed_dma_cycles": 998,
+          "goal_ms": 0.92,
+          "mean_cycles": 66194,
+          "reduction_percent": 2.527352243890224,
+          "runs": 3,
+          "score_cycles": 65786,
+          "score_ms": 0.9136944444444445,
+          "stretch_ms": 0.9,
+          "tail_ms": 0.005666666666666667,
+          "total_ms": 0.9193611111111111,
+          "within_goal": true,
+          "within_stretch": false
+        },
+        "control": {
+          "control_cycles": 336.9999999999927,
+          "engine_cycles": 65430.333333333336,
+          "exposed_dma_cycles": 2143,
+          "mean_cycles": 67910.33333333333,
+          "runs": 3,
+          "score_cycles": 67446.33333333333,
+          "score_ms": 0.9367546296296295,
+          "tail_ms": 0.0064444444444444445,
+          "total_ms": 0.943199074074074
+        },
+        "prime": {
+          "control_cycles": 175,
+          "engine_cycles": 65305,
+          "exposed_dma_cycles": 1039,
+          "mean_cycles": 66519,
+          "runs": 1,
+          "score_cycles": 66111,
+          "score_ms": 0.9182083333333333,
+          "tail_ms": 0.005666666666666667,
+          "total_ms": 0.923875
+        },
+        "repeat_control": {
+          "control_cycles": 337.0000000000023,
+          "engine_cycles": 65431.333333333336,
+          "exposed_dma_cycles": 2144.3333333333335,
+          "mean_cycles": 67912.66666666667,
+          "runs": 3,
+          "score_cycles": 67448.66666666667,
+          "score_ms": 0.9367870370370371,
+          "tail_ms": 0.0064444444444444445,
+          "total_ms": 0.9432314814814815
+        },
+        "repeat_control_prime": {
+          "control_cycles": 337,
+          "engine_cycles": 65444,
+          "exposed_dma_cycles": 2146,
+          "mean_cycles": 67927,
+          "runs": 1,
+          "score_cycles": 67463,
+          "score_ms": 0.9369861111111111,
+          "tail_ms": 0.0064444444444444445,
+          "total_ms": 0.9434305555555556
+        },
+        "warm": {
+          "control_cycles": 171.00000000000728,
+          "engine_cycles": 65292.666666666664,
+          "exposed_dma_cycles": 665,
+          "goal_ms": 0.92,
+          "mean_cycles": 66128.66666666667,
+          "reduction_percent": 2.6269031795737696,
+          "runs": 3,
+          "score_cycles": 66005.66666666667,
+          "score_ms": 0.9167453703703704,
+          "stretch_ms": 0.9,
+          "tail_ms": 0.0017083333333333334,
+          "total_ms": 0.9184537037037038,
+          "within_goal": true,
+          "within_stretch": false
+        }
+      },
+      "slow": {
+        "cold": {
+          "control_cycles": 189.00000000000455,
+          "engine_cycles": 67012,
+          "exposed_dma_cycles": 4497.666666666667,
+          "goal_ms": 0.92,
+          "mean_cycles": 71698.66666666667,
+          "reduction_percent": 3.390165465945638,
+          "runs": 3,
+          "score_cycles": 71130.66666666667,
+          "score_ms": 0.987925925925926,
+          "stretch_ms": 0.9,
+          "tail_ms": 0.00788888888888889,
+          "total_ms": 0.9958148148148149,
+          "within_goal": false,
+          "within_stretch": false
+        },
+        "control": {
+          "control_cycles": 291.00000000001,
+          "engine_cycles": 67506.33333333333,
+          "exposed_dma_cycles": 6417.333333333333,
+          "mean_cycles": 74214.66666666667,
+          "runs": 3,
+          "score_cycles": 73510.66666666667,
+          "score_ms": 1.0209814814814815,
+          "tail_ms": 0.009777777777777778,
+          "total_ms": 1.0307592592592594
+        },
+        "prime": {
+          "control_cycles": 187,
+          "engine_cycles": 67364,
+          "exposed_dma_cycles": 4678,
+          "mean_cycles": 72229,
+          "runs": 1,
+          "score_cycles": 71661,
+          "score_ms": 0.9952916666666667,
+          "tail_ms": 0.00788888888888889,
+          "total_ms": 1.0031805555555555
+        },
+        "repeat_control": {
+          "control_cycles": 291.00000000001,
+          "engine_cycles": 67506.33333333333,
+          "exposed_dma_cycles": 6417.333333333333,
+          "mean_cycles": 74214.66666666667,
+          "runs": 3,
+          "score_cycles": 73510.66666666667,
+          "score_ms": 1.0209814814814815,
+          "tail_ms": 0.009777777777777778,
+          "total_ms": 1.0307592592592594
+        },
+        "repeat_control_prime": {
+          "control_cycles": 291,
+          "engine_cycles": 67525,
+          "exposed_dma_cycles": 6413,
+          "mean_cycles": 74229,
+          "runs": 1,
+          "score_cycles": 73522,
+          "score_ms": 1.0211388888888888,
+          "tail_ms": 0.009819444444444445,
+          "total_ms": 1.0309583333333334
+        },
+        "warm": {
+          "control_cycles": 183,
+          "engine_cycles": 67363,
+          "exposed_dma_cycles": 4136,
+          "goal_ms": 0.92,
+          "mean_cycles": 71682,
+          "reduction_percent": 3.41262284184618,
+          "runs": 3,
+          "score_cycles": 71479,
+          "score_ms": 0.9927638888888889,
+          "stretch_ms": 0.9,
+          "tail_ms": 0.0028194444444444443,
+          "total_ms": 0.9955833333333334,
+          "within_goal": false,
+          "within_stretch": false
+        }
+      }
+    }
+  },
+  "physical_board": false,
+  "scope": "Device launch through the score checkpoint, hardware Softmax and final write drain",
+  "stretch_met": false
+}

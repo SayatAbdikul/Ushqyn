@@ -73,6 +73,15 @@ latency through hardware Softmax and the final write averages
 and **10.21%** below Phase 13. Both models miss the absolute and 30%
 targets. Board testing is pending. Run `make p14-check` for offline checks.
 
+The [Phase 15 compiler package](hardware/releases/phase15/README.md)
+uses the same 72 MHz Phase 14 image. Simulated repeated inference through
+hardware Softmax and the final write averages **0.4035 ms KWS** and
+**0.9185 ms VWW**. These times improve on matched Phase 14 runs by
+**4.47%** and **2.63%**. VWW meets its mean latency goal. KWS misses by
+3.5 µs. Cold runs average 0.4179 ms and 0.9194 ms. Board testing is pending.
+Run `make p15-check` to verify the compiler and `make p15-extract` to
+prepare the board package.
+
 The earlier reset-corrected G3 on-chip release separately passed MLP → SmallCNN →
 MLP with 1,000 exact jobs per stage and a 10,000-image SmallCNN run. The Phase 4
 release established exact autonomous SDRAM execution of all 22 KWS and 58 VWW

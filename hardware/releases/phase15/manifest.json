@@ -1,0 +1,31 @@
+{
+  "artifacts": {
+    "validation/comparison.json": "cf676ef6566cf0b8b4d3fe6fc1e515ef9ae8a3ebf6d3f0b2f226b4d820b9c25c",
+    "validation/layers.json": "d14988c7feefad60913afe2b35583f4e9f64868a7c5f0aaa0b7a3ec3d8c1bb3e",
+    "validation/memory.json": "876a2c21c9aff33ca225e1a22fd670a902fb43540b8779b23d0a9198fe49ee89",
+    "validation/slow.json": "c9b56ac0363bcdf96490b3ab3e4167251fd445af29b71d8b56b10c76353cb444"
+  },
+  "baud": 750000,
+  "bitstream_sha256": "40d7ca429a98b8e359cf3b88cf9cf2622af96538ed2a544dd265e0b567debd06",
+  "inventories": {
+    "cold": "55f3f7eeb37d2f7e0755361c3f9232224c03f87abf1d993411c90531666b5b4e",
+    "prime": "ccf3fd6977484ff7431753ce54145b66cf6374bc71970183b74913c56519a313",
+    "warm": "dbc7d875d3f5b02773f3426f3cad50e60b8893baadaf52d92e62034aa65adf77"
+  },
+  "phase14_manifest_sha256": "e808bb6cc4782e4638712e544fef599c47892078710a0a8c1d4e66f4ec5ac5c8",
+  "physical_board": false,
+  "sources": {
+    "test/phase15/observer.py": "a666e131449ec2d542327f8b8cbdc92c315b0c1e9a36076d5f17817ff63b7fc5",
+    "test/phase15/simulate.py": "cdc800c3daf483ab61fdaeaed21a16b08cf0bfc69797d6673fa64aa8714f5709",
+    "test/phase15/test_kws.py": "64bdd19b93849e1678bd21c62da2f290ff8ba69e0fb2d7355941255b4d851693",
+    "test/phase15/test_phase15.py": "99a27de755407d6538fc39caf87eec66c11c97bfebd632e5fec3eeffe5e71924",
+    "test/phase15/test_vww.py": "b14621b80b97f69ffd7864950dcc27f5c103957984ca6de6ac6c469f567617fd",
+    "tools/phase15/board.py": "97b479e87c125a9dbeb2486594f3713fe8e2862ada69ac826fdc3b888927f090",
+    "tools/phase15/compare.py": "d3f0040cc26736bd1d531e90276db41d2f96668d2ff7bcc64a87ef88056fbc75",
+    "tools/phase15/kws.py": "1a0923c5a41a3cff765115709f7d60896a0c618fe590b8773bc78db3de223fa9",
+    "tools/phase15/programs.py": "35d5356f31108a410d0e3657f0cc4b1fd43ef61171d411a10d4c9696ded9f567",
+    "tools/phase15/release.py": "ec0ac94906f1da8c80728598bcf08074ce35dcad264ce6a5ecef52d8874f63c6",
+    "tools/phase15/vww.py": "64b53fd8943466db4f1964a079399bb0216cbbbb0a94a1e0f6b391ba9111f2a8"
+  },
+  "timer_hz": 72000000
+}

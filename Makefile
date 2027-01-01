@@ -68,6 +68,12 @@ help:
 	@echo "  p14-simulate   Compile and run Phase 14 without a routed image"
 	@echo "  p14-goals      Require KWS <= 0.38 ms and VWW <= 0.82 ms"
 	@echo "  p14-stretch    Require both latencies to fall by 30% from Phase 13"
+	@echo "  p15-check      Verify the compiler release on the unchanged Phase 14 image"
+	@echo "  p15-extract    Prepare cold, priming and repeated programs for board tests"
+	@echo "  p15-replay     Replay the memory and intermediate output comparisons"
+	@echo "  p15-simulate   Build and simulate new Phase 15 compiler output"
+	@echo "  p15-goals      Require repeated KWS <= 0.400 ms and VWW <= 0.920 ms"
+	@echo "  p15-stretch    Require repeated KWS <= 0.395 ms and VWW <= 0.900 ms"
 	@echo "  heavy-test     Full MLP MNIST cocotb test (requires Verilator)"
 	@echo "                 Pass NUM_IMAGES=N to test N images (default: 2 here)."
 	@echo "  clean          Remove generated artifacts and caches"
@@ -233,6 +239,27 @@ p14-goals:
 
 p14-stretch:
 	$(PYTHON) tools/phase14/release.py check --require-stretch
+
+.PHONY: p15-check p15-extract p15-replay p15-simulate p15-goals p15-stretch
+p15-check:
+	$(PYTHON) tools/phase15/release.py check
+	$(PYTHON) -m unittest discover -s test/phase15
+
+p15-extract:
+	$(PYTHON) tools/phase15/release.py extract
+	$(PYTHON) tools/phase15/board.py
+
+p15-replay:
+	$(PYTHON) tools/phase15/release.py replay
+
+p15-simulate:
+	$(PYTHON) tools/phase15/release.py simulate
+
+p15-goals:
+	$(PYTHON) tools/phase15/release.py check --require-goals
+
+p15-stretch:
+	$(PYTHON) tools/phase15/release.py check --require-stretch
 
 .PHONY: p6-opt-fixtures p6-opt-native p6-opt-search p6-opt-audit
 p6-opt-fixtures:
