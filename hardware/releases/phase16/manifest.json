@@ -1,0 +1,483 @@
+{
+  "clock_hz": 72000000,
+  "compiler": "197ea1686bf0d6734575cad6d94436a353f504fbaab3b32a3b61a4e1a7a86d4e",
+  "gates": {
+    "kws-cold": {
+      "change_pct": 0.08507640259749483,
+      "cycles": 150581,
+      "inputs": 5,
+      "maximum": 151957,
+      "mean_ms": 0.41828055555555554,
+      "passed": true,
+      "reference": 150453,
+      "score_ms": 0.4084055555555556
+    },
+    "kws-warm": {
+      "change_pct": 0.08811725101713908,
+      "cycles": 145389,
+      "inputs": 5,
+      "maximum": 146713,
+      "mean_ms": 0.4038583333333333,
+      "passed": true,
+      "reference": 145261,
+      "score_ms": 0.39794166666666664
+    },
+    "vww-cold": {
+      "change_pct": 0.5398273760965244,
+      "cycles": 199654,
+      "inputs": 3,
+      "maximum": 200567,
+      "mean_ms": 0.924324074074074,
+      "passed": true,
+      "reference": 198582,
+      "score_ms": 0.9186574074074073
+    },
+    "vww-warm": {
+      "change_pct": 0.15474882300161585,
+      "cycles": 198693,
+      "inputs": 3,
+      "maximum": 200369,
+      "mean_ms": 0.919875,
+      "passed": true,
+      "reference": 198386,
+      "score_ms": 0.9181666666666667
+    }
+  },
+  "image_sha256": "40d7ca429a98b8e359cf3b88cf9cf2622af96538ed2a544dd265e0b567debd06",
+  "models": {
+    "ionosphere": {
+      "count": 4,
+      "decisions": [
+        {
+          "cold": 1780,
+          "cycles": 1780,
+          "retained": 1780,
+          "runs": 1,
+          "selected": "cold"
+        },
+        {
+          "cold": 3560,
+          "cycles": 3220,
+          "retained": 3220,
+          "runs": 2,
+          "selected": "retained"
+        },
+        {
+          "cold": 10680,
+          "cycles": 8980,
+          "retained": 8980,
+          "runs": 6,
+          "selected": "retained"
+        },
+        {
+          "cold": 42720,
+          "cycles": 34900,
+          "retained": 34900,
+          "runs": 24,
+          "selected": "retained"
+        },
+        {
+          "cold": 1780,
+          "cycles": 1440,
+          "retained": 1440,
+          "runs": "stream",
+          "selected": "retained"
+        }
+      ],
+      "fixtures": {
+        "cold/0": "4707d7c31cd9647b374393c1c0841c09042fd8238f06be10ecec303443e72591",
+        "cold/1": "4dc2fa36f9c644688833c0fd396f1f7d430fc728a084fb9a5864ce4c21ff9440",
+        "cold/2": "52f49e0f674f618556e09939dbcf01e4d7d505ba75084052ff97e0b3807c1f0c",
+        "cold/3": "45d5c1b8dc679c48a770446750120afd6efb5b02e5e539074344080b4d3688a0",
+        "prime/0": "e895c8394703ac7835775b49d4590573f1ba02f81253ff733e3823e398f22710",
+        "prime/1": "4087adb598f244df627a6b274870f90bcdaa45cd42381eb67695e5f52139c7c0",
+        "prime/2": "ec5ac4a6def387f40fade81e55dbaa02cd670cd74185fd2fea2ff85bd99d1bbe",
+        "prime/3": "4654d0098a01e6c7efbc7b22b0d85808782b7d5c9d682221af8dade43549c5dc",
+        "warm/0": "e2a84c2be55bd0b5b737a42402de9abffeed1fb08c8b67eba7b5adb21f79cdbf",
+        "warm/1": "1c65088ee41e407bea19dec704b551a667141e628cc0f693655f8191a15bb2da",
+        "warm/2": "6ebb6cd538694db3c6587b3f713ba3ab1f031893fa5e5ce39f580999ba6a2380",
+        "warm/3": "7884ddcab7979fde466ead26c40772760b2c5f326e6748a5f0877d77b6a47c65"
+      },
+      "hashes": {
+        "cold": "da610c86d8f7561994cbf91120e41c5fec851cf0e81c54bb5e6a7bb82439dea0",
+        "payload": "ad4515d0ca645a28a1435434391c16da7d2da10701cafcf58b0c740e4042f9a2",
+        "prime": "7755757bcefd3df66935eea82e6a29eb0c3964fadadf5e4216580e7cd5131c9f",
+        "warm": "eccdb6fcbcc155af76964a68508eb7325b47086444afe554f6611bf7e2372d19"
+      },
+      "manifest": "02e435a8601c332413a390a8a9937b040cc986b78ed396eb5c6484b6ee2bd22d",
+      "model": "433aaa672283483893bd3eaa24cb760e88449443d586ef20fd44004e808794f8",
+      "output": "hardware_softmax"
+    },
+    "kws": {
+      "count": 4,
+      "decisions": [
+        {
+          "cold": 30027,
+          "cycles": 30027,
+          "retained": 30027,
+          "runs": 1,
+          "selected": "cold"
+        },
+        {
+          "cold": 60054,
+          "cycles": 59052,
+          "retained": 59052,
+          "runs": 2,
+          "selected": "retained"
+        },
+        {
+          "cold": 180162,
+          "cycles": 175152,
+          "retained": 175152,
+          "runs": 6,
+          "selected": "retained"
+        },
+        {
+          "cold": 720648,
+          "cycles": 697602,
+          "retained": 697602,
+          "runs": 24,
+          "selected": "retained"
+        },
+        {
+          "cold": 30027,
+          "cycles": 29025,
+          "retained": 29025,
+          "runs": "stream",
+          "selected": "retained"
+        }
+      ],
+      "fixtures": {
+        "cold/0": "1cbaba1f5b82bcd9897d0ecce15ed2e5819b36f542d96ac208f06de820625f5d",
+        "cold/1": "7a05b48c41c7ce446e8b3482288eed26e889e08c005c794d16bf750d8790618f",
+        "cold/2": "f5169a6bbe3082a3079d3b65ade355207aee6a3366d1db9460cf12311a42e885",
+        "cold/3": "69e106eff11f4e419ee7889ba8ccc6324b879b550f38fbc1ae67caf94dec6c32",
+        "prime/0": "d4599ffda3c1835cb3a3788149b054659006ebe53120be0e331d4cd3a0ec179b",
+        "prime/1": "50f6f44956f0fd4af9c979068707820fed0feb0b23504684fc6ee12adbaf8bf9",
+        "prime/2": "d6c4f87d293bbe7210cf1a67dd5d5e19f246bf7cf6b85533962a28a678778adc",
+        "prime/3": "eb6762484f78f816ef2dfeaf76bc9d89e12f86053fdce846e5f7fdb26fd1f35d",
+        "warm/0": "c5eaf033e585ed7bca8a54822c444979858e088ccdeb91ca6edd1e94bbde3749",
+        "warm/1": "c428da8ed6900f767c9878282f143cdca66b7c0eeea0e3bd4f19e465bb3d8a9d",
+        "warm/2": "94147ec9a32a1ff227a85106ae592165b93c1b4d19d1c8830b4756e106d13206",
+        "warm/3": "519d44ae09334b4920322534e4852dd8441352987945b2ea30fc208945cb2158"
+      },
+      "hashes": {
+        "cold": "a72bc5519f13a3e5fc66656149839ed9562cbd367abc1cc43cae3a8fa21602b3",
+        "payload": "c44b8cb7125d45c9e0be99b0cf0d521b805b7aad87cbeb6175896407863a49d8",
+        "prime": "c1f5ed01a3a5a40f83900435ced1c2eca5b4ec60f7dc564bc820e5b7488b26c9",
+        "warm": "72e677c76b5c5502b9f94af81bd75e68e1917ebd99f72fca480a7ad74fb88f02"
+      },
+      "manifest": "279e1636cd0cccad7101aa229177a5698f931ecbf9f17cabc9e9dfe066686b4a",
+      "model": "aeea436800704fce17b17292e4412630ad856e9d777c044c64ef748a880bd0ae",
+      "output": "hardware_softmax"
+    },
+    "optdigits": {
+      "count": 4,
+      "decisions": [
+        {
+          "cold": 4734,
+          "cycles": 4734,
+          "retained": 4734,
+          "runs": 1,
+          "selected": "cold"
+        },
+        {
+          "cold": 9468,
+          "cycles": 9380,
+          "retained": 9380,
+          "runs": 2,
+          "selected": "retained"
+        },
+        {
+          "cold": 28404,
+          "cycles": 27964,
+          "retained": 27964,
+          "runs": 6,
+          "selected": "retained"
+        },
+        {
+          "cold": 113616,
+          "cycles": 111592,
+          "retained": 111592,
+          "runs": 24,
+          "selected": "retained"
+        },
+        {
+          "cold": 4734,
+          "cycles": 4646,
+          "retained": 4646,
+          "runs": "stream",
+          "selected": "retained"
+        }
+      ],
+      "fixtures": {
+        "cold/0": "93a75920d6d84adc2b7fd05318e382bdf2c46bb2d448356c4e656eca598daf2d",
+        "cold/1": "6c30d00a08e991d0c2ace4cea57a5ec0bbdc89be98a5e52a6b87d55a1e03e30d",
+        "cold/2": "d58c158ca59ecad0f58aa3ebbf6b057793ce72cfe76ab5e733c16a2251021d20",
+        "cold/3": "338e49dd9ad8af3e4ad932ba81ab6962ff9577d9c498670fcc6245353191f640",
+        "prime/0": "ac604cbd269652978112293aac24100a1927afc9a1e993643f16a6250127aa5a",
+        "prime/1": "23b1f3cae6e6ed19b913675c0db302e9eeb56697a80cea417a75d48522b68024",
+        "prime/2": "e19d16ffb528fa949ae451c1e135424b43d1aa55ccfecd81a6425eee55968c7c",
+        "prime/3": "7541b01772564bc841566de4bc7b7340eb0a082d0b9b35f041de370d3b8ed3a2",
+        "warm/0": "1f40abd88f41a81e6f56e54022492fd3db4138be73be24a667e49b215c8d3eab",
+        "warm/1": "9b2af87338d219e31b359780e0cafe4472937f1adc0642c7940916887474b444",
+        "warm/2": "a9a00dffc0a8b49581b72ef3f7b47a94924395402639dcdaff0995f743ae58f4",
+        "warm/3": "f775f425c1eabc8a207c7eee08ed1bff14e58d656bb6fa56bd9ba34122498783"
+      },
+      "hashes": {
+        "cold": "4fce9c623b39269c67a2a3f9d404840957bd7df815b07b096d84796155a872c7",
+        "payload": "983f8a8aee19ebcced2865111f5dca659155f00781d787a0a649030abaa49aaa",
+        "prime": "76372c2256f0aada2ba0f342a87bd43cd67d521782574df28bab230da0f933b1",
+        "warm": "1a8ac8301bd714a0a6506356a697df8b19c65538f023cadb8c3dca773b95675d"
+      },
+      "manifest": "5d40d9b8dd89fdeebf3dfe9a0c4a90215558b8a267046ca0eb7495eb113c2b79",
+      "model": "31371a0ce233fab611b4bb035ac7fdc53c6ed8a993f7822a6c50b7997a3b0ff3",
+      "output": "scores_only"
+    },
+    "pendigits": {
+      "count": 4,
+      "decisions": [
+        {
+          "cold": 1526,
+          "cycles": 1526,
+          "retained": 1635,
+          "runs": 1,
+          "selected": "cold"
+        },
+        {
+          "cold": 3052,
+          "cycles": 3052,
+          "retained": 3086,
+          "runs": 2,
+          "selected": "cold"
+        },
+        {
+          "cold": 9156,
+          "cycles": 8890,
+          "retained": 8890,
+          "runs": 6,
+          "selected": "retained"
+        },
+        {
+          "cold": 36624,
+          "cycles": 35008,
+          "retained": 35008,
+          "runs": 24,
+          "selected": "retained"
+        },
+        {
+          "cold": 1526,
+          "cycles": 1451,
+          "retained": 1451,
+          "runs": "stream",
+          "selected": "retained"
+        }
+      ],
+      "fixtures": {
+        "cold/0": "059f94da40ce9c37b6e14b866d7705f1019688fe9a6c14fce6c8a88545d82697",
+        "cold/1": "e030388d679dc6f3505d5ed4568a229d4870522e0897641562796f519b726a6d",
+        "cold/2": "0498ba426fbd3d9a6e3ff63746dc2e8704062e86d9107a500e2c537e2dae7666",
+        "cold/3": "ba525dd08e90a0e7ed713060c1f0c97da16da0dd683bc041b412f176fe6a19a3",
+        "prime/0": "09c62c49389eb015fe9f61e30af99087c2d848fafae31a76b2932dcaf1eb4734",
+        "prime/1": "9bdbf1ac3acf5b068795e83416b3f823e7b7cac7f8f916aa04550fae9a07a0da",
+        "prime/2": "a52b586c418086db5f1821e919f2bf5e74298ce057c7ef5e4e5d310c12623ccf",
+        "prime/3": "3d3c506186a2494773906fe7c270de0d7a9c159f628afa502c2e4ff30fd0a6cd",
+        "warm/0": "5de4a804c8ab528167e4f48e3d471a77eed28aa6a94f0683a1430f0c7b86c89c",
+        "warm/1": "1893125a20873fbc98ce7b6d9f7b0f23f10f2149092dcec56455794d0db09254",
+        "warm/2": "a7babe0bc277abba0492c23245b2f6b81488c2b3e85d740e813da2b3a154e6f1",
+        "warm/3": "32a2c1b2c176b0eaa866727d99ec8494957a4040633ec8aac15816610da3850f"
+      },
+      "hashes": {
+        "cold": "f4c2fc75429d958dd071f03a19247bab5d5c45688b93b7bc960eb5442dd9fe92",
+        "payload": "0bdc4bc8d127a82aa4124c54e7b120e74ab35fa9d8e5f25e54ae4fb55470202b",
+        "prime": "971a9d961ca027b61ebdf58a81e8eea7059ce36874f38c32c89f4e8f4dd04152",
+        "warm": "e0229aa2a361993f212251e243e606d3b46c5eba63dc4471286c69bfc30edba8"
+      },
+      "manifest": "f597f915f075dd857123d13049c9c41cb8518e110e21a135c25979ab941ec3e1",
+      "model": "4bc9cb91213382d259b0cdc69eee93f1120f4872d9c1224969fde1e1835c7822",
+      "output": "scores_only"
+    },
+    "sonar": {
+      "count": 4,
+      "decisions": [
+        {
+          "cold": 1754,
+          "cycles": 1754,
+          "retained": 1756,
+          "runs": 1,
+          "selected": "cold"
+        },
+        {
+          "cold": 3508,
+          "cycles": 3136,
+          "retained": 3136,
+          "runs": 2,
+          "selected": "retained"
+        },
+        {
+          "cold": 10524,
+          "cycles": 8656,
+          "retained": 8656,
+          "runs": 6,
+          "selected": "retained"
+        },
+        {
+          "cold": 42096,
+          "cycles": 33496,
+          "retained": 33496,
+          "runs": 24,
+          "selected": "retained"
+        },
+        {
+          "cold": 1754,
+          "cycles": 1380,
+          "retained": 1380,
+          "runs": "stream",
+          "selected": "retained"
+        }
+      ],
+      "fixtures": {
+        "cold/0": "e109b9984ee33eb4d1cfe2101b940bfd6489e7f2082c2dac4c611c914e5ae960",
+        "cold/1": "c046fa1a335f77bd41856fa8d36c75c32464d3244f9eb52d044a83e0bc725c65",
+        "cold/2": "8c868438d78b15dbda55cae41b1ac0274f41b371d0ee09f483d57fb11e92f7dd",
+        "cold/3": "815dc9eaab5f193ac8017953363755085ed64900c37a0630ded9985669986680",
+        "prime/0": "9b2696204cba2425e4e11b7b23ac848c34d60c6a81da2d51f390a5a06b29c23b",
+        "prime/1": "787f8fa58a32fe1c9e31e162c3fcfc8fdad34cfcabfda7bb79f781aba92b25c4",
+        "prime/2": "ea24e638df4687ac2bb2896d9afcc66c4b7c6a2f22bbfa7b4fb56e8699579bd6",
+        "prime/3": "413dc0c7f46b85e844d2bee179a7b3a4bc370e80e83c7fd4d03f013fe6f685a8",
+        "warm/0": "fbe5e5964a3b672380b0e6c9fecac94780ba8c15329bcaeea7b73b0f628a37a5",
+        "warm/1": "b29daea0c458d6aa718b69e09a9b68c99e668e04036a5370b750e5f57e5aa12e",
+        "warm/2": "680e986d8c70930904596e2383b1fa0f46b13d7b0afcf589e2fae5d73d6640e4",
+        "warm/3": "b837d58efd32962dacc104bc3360607f05f209ff4f41f08eabc532ca7e10b0f3"
+      },
+      "hashes": {
+        "cold": "76e22cda110052f0aabe68c0821daedd4b9c3d4e050e814f397755cf6fdab143",
+        "payload": "ffc6a1632ca3d07530ea273c3f61eb29db668ea8977f13f140891499f2616bef",
+        "prime": "b6f217d7125fcb60b3810f672469555148b94ae05845de0e9645bdfbdc1129f5",
+        "warm": "0eff9b3dfe8377a848e9f697497d7c8dde1187c44ccf61b1f9dd3061407f04ca"
+      },
+      "manifest": "b368ca1805c8146bf3ea72ee6cfa5edfa17fb32eed4fd176e71285379595912e",
+      "model": "762452dcddd5c98fc65ad391bbd5e749e1dcce28f5e196c67b3f844e015865f6",
+      "output": "hardware_softmax"
+    },
+    "vww": {
+      "count": 3,
+      "decisions": [
+        {
+          "cold": 63677,
+          "cycles": 63677,
+          "retained": 63682,
+          "runs": 1,
+          "selected": "cold"
+        },
+        {
+          "cold": 127354,
+          "cycles": 127004,
+          "retained": 127004,
+          "runs": 2,
+          "selected": "retained"
+        },
+        {
+          "cold": 382062,
+          "cycles": 380292,
+          "retained": 380292,
+          "runs": 6,
+          "selected": "retained"
+        },
+        {
+          "cold": 1528248,
+          "cycles": 1520088,
+          "retained": 1520088,
+          "runs": 24,
+          "selected": "retained"
+        },
+        {
+          "cold": 63677,
+          "cycles": 63322,
+          "retained": 63322,
+          "runs": "stream",
+          "selected": "retained"
+        }
+      ],
+      "fixtures": {
+        "cold/0": "c29f8da61f52a702bbf0ede34366c1615d9386641970c419acca7e692a80d281",
+        "cold/1": "f1cb71ce9dbc04013ba235b7ef328c2fdfeabc940f6592bdfffe74c8673c049f",
+        "cold/2": "b98fd86b0abd6e424a0b80f38975e9621f1970481b853a2baeef3223e13d5201",
+        "prime/0": "ad25486f5e35039f1dd7db66537f222d5140cdd70096947b8c927b68ba1c862b",
+        "prime/1": "b90a5b50a66ed67d7795d0914b4e0ad51d9bc16f823ef4aa8789469e887fe730",
+        "prime/2": "4f1bd22eccfeefedf3a85e9b5b7dc955f93eff80fa2a8623aff37600e879c27e",
+        "warm/0": "47770f4bd1e315ce9ce53e60380abc62cf015db08645adec7bba2aec0cfae089",
+        "warm/1": "ee14ea0e737fc21239bfe72feec2e7be569a99b6f3fa593e9d6312ab4223d43e",
+        "warm/2": "fac6686d6946ad507b5613c94d93cb7aefcf76fda55c9f435f946e51a487ee5a"
+      },
+      "hashes": {
+        "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312",
+        "payload": "e46cb04a3f85d5ec88637034e75fc5fa6b3519caaf892a50d2aab90d61f6c30b",
+        "prime": "cb18669e5e853a6a6cc9801a176d93165fc6703f86560cbf6b454295a5ca516a",
+        "warm": "874287f4317a30688b8f33d84650a56b7b0679a071bd29ef40ab3375e742116e"
+      },
+      "manifest": "feec28da48c711d8221ba8ce41b751f6e906fa6916c334faaf8cb1647530e7b0",
+      "model": "597a384c8c2c8a1276f04702f25013b7838f2f814f1ca7c174d295b73e3d6b7b",
+      "output": "hardware_softmax"
+    }
+  },
+  "physical_board": false,
+  "sources": {
+    "benchmarks/phase16/manifest.json": "13598a6b30ad88819e7b8182be519e7c071a178661c493467348d62dc1a283dc",
+    "benchmarks/phase16/original_inputs.json": "f070fb1c1423705c35c3ae13fe95410ea5c22ad369a068fc37891f41b324b5c1",
+    "compiler/phase16/__init__.py": "be43e175666af48f6068628192d8c2e69eb40e795fcf4e993535b7aac40a4d61",
+    "compiler/phase16/api.py": "4b9a5511cae5e5fd0ee55abba79c416017e7826a53f5b929b0e2e0440e0f9d64",
+    "compiler/phase16/emit.py": "7c955be9638bba2f501e8d349a37a829945ac02ae703ea2e8e45e85789c23ea3",
+    "compiler/phase16/importer.py": "e195d673c4e041c46eaebcf348d3d77639e9db4d6613b94a0b65526f5c91c0f2",
+    "compiler/phase16/lower.py": "a7f7f5f8c2f1c337044298e5b3132e8b3621f6994ffce144fdca1e59b52603ba",
+    "compiler/phase16/reference.py": "1a710a241effa516fe16faccc6cacc31063757f523f8cca241da99cb661b066e",
+    "compiler/phase16/scheduler.py": "0c3daa65b77040063aae3dbb0a57d682639624f015fc9c744954befb9c8b48ee",
+    "compiler/phase16/trace.py": "46262bfbf2ffe1f122d9b70029dc9aca92baa16113e71dbb03eccd56a503034d",
+    "compiler/phase16/verify.py": "17dea67a52f0a8c6ebd54bdbe854fe37107b118caa1899b23ab10360637aa09f",
+    "hardware/releases/phase15/manifest.json": "c14cca815672617a90d9cd894028b927862afbb84227b48a04d6402ba4bc2e9d",
+    "hardware/releases/phase16/first_attempt.json": "ab0fee62fd7da999fdcd1700921379d0ad76ba54f0b61548f6a610772c0c6429",
+    "hardware/releases/phase16/freeze.json": "0ce2c2a2c869edfc6ac95c7acdfb7854e383c1aa301580b18cd6781b9cb7ec90",
+    "test/phase16/memory.cpp": "44188004b188ba9ae58752adfbf0d9145080781d41c37587b5550d5d4e7d3d79",
+    "test/phase16/test_board.py": "fb3d45627ec12687dd49d947f2daec660dc8bab0ca3f5e004325c768515074e7",
+    "test/phase16/test_importer.py": "b29a22176840d493bf54192eb088ca719cc7945a27f2c988bf4ddecd854b2038",
+    "test/phase16/test_models.py": "e391b07270e415676a6ae67495bd6e6a03cced5f9b8b6759c2074ad2a67fd00e",
+    "test/phase16/test_scheduler.py": "0df7b8a48d1b908da213b9a635a8648b205581cb343e46d4657e4ed776e9e752",
+    "tools/phase16/board.py": "4fb03ad26ada59ff1d1c9b131c5c4eddb53999dbb4f95d2d298d655d0429c657",
+    "tools/phase16/compare_litert.py": "bbaac9da241331a7f312d07293eb3361d6ef167e548c8f42ea4a803899771479",
+    "tools/phase16/compile.py": "a400ebfe7c41eaf8f7b35f9da86acb58c5d3801f84de3c24251f177d666a6049",
+    "tools/phase16/evaluate.py": "5515aed628205c33c618ca11f849d01435a5cd19988aa83aeb4d0aa564f07083",
+    "tools/phase16/models.py": "91be36d9a8e7841d734a0a006b6be31bf4e90bea12f2a729381b0b18a47d91b6",
+    "tools/phase16/models_export.py": "2f45eee57a62fb0cee14f710c19e0d4739a4b02774af6db31b0cbbd43c524816",
+    "tools/phase16/models_train.py": "8f6d83d1928cd2241445c1c00df2a8260d22c120812cd66e0f9ce52e421e6150",
+    "tools/phase16/original_examples.py": "62becc522fad8beb03158a77061e2c25c118665190aba056ba4ca72a39003389",
+    "tools/phase16/regression.py": "00ede6388eeebfa3750921ef0529462f39a3653a2c1d3583f77b36db2f935237",
+    "tools/phase16/release.py": "9a073756971a50c9223acf10a0264ba3140cdc63df13cc3464defac8f25f64d5",
+    "tools/phase16/run.py": "e14771e95511e02bf0080ec42290f7ffdbb5ecdbf85d858eb23544a9e48a3e6c",
+    "tools/phase16/simulate.py": "4f57084af28eb551c195f1d5dbc15bae0d78fe188fec112ba575e64ff32b197f",
+    "tools/phase16/study.py": "68b33754257d28f148f0503bad3e582d04a9a8adb537e6043c75025817b4c3a8"
+  },
+  "validation": {
+    "ionosphere-pilot.json": "db700d33453184d20d03e19721d0b1d99711c5d18335f5fb97f5aded8e7350af",
+    "ionosphere-study.json": "76f35c7b5d84185bd3124faca1c12d0cc9f388dc7ad04a80ca2e5c579f201982",
+    "ionosphere-tune.json": "3612a1ff223cd504203545e84adc72c83b24303493c8097e4ae68eeb9ac6a710",
+    "join-residual.json": "b3587d8cea507599aa0312bbc7e19d995b6cda7524a3a6cf6208ebb2805d8456",
+    "kws-pilot.json": "efa9765028a52ad2629a0db02511a0c520a1260a31fc0c1445493562eb6692b4",
+    "kws-study.json": "34b427ff9ec1da1b4f824c24dc47ea80faca12ffe2fb83ad0be2f7b5cef0457f",
+    "kws-tune.json": "c045408ebbcb5c1307a74c6ef0e783b6b835dc854b392615d9a9dde66f3492b6",
+    "litert.json": "6704df254144c1e474051caa8154ca31869d4f442835872554884d63b22df744",
+    "optdigits-pilot.json": "09f594d481f65fb20ac5e371cafafc9a612404bb8e5f92b582ca61f738210c44",
+    "optdigits-study.json": "b0f197930ecdc60f143b04f04412a938d290032f53dbbc721efc6e7e247f1085",
+    "optdigits-tune.json": "039b76434e8f01f831c80df1d3e1afb150a7fc1e1da84fab0493454d8c9d6bea",
+    "pendigits-pilot.json": "6ff1cff475d19e43ac4363261f61646b9eb0ed6df36b65b5c11cef4517b79d8a",
+    "pendigits-study.json": "cb87eed5a9073e58232b827806f9b975df14e84c52c638de0df493fadcb636dc",
+    "pendigits-tune.json": "aed1cf9c93f261740c586f04d46ae3f5adb106eecfbbad5cc4f2fe5eb452041c",
+    "regression.json": "725a3c07a9fa3efa4bfe1413cb8ae18269a1ca38751c1b92bab561a9ba8090ab",
+    "sonar-pilot.json": "b77ab4395c0b2375d7caf0e6694bc4ef4e53f12aabc08a0c697055d6b3de4668",
+    "sonar-study.json": "e34af1612602e8805920bb3be6ce647fcf7f36e8569b98ce5aab6e308e43b32d",
+    "sonar-tune.json": "e12f2416360b543d55215b5f437da1b88de852edbe2092ca3ac272be3b5d3e66",
+    "vww-no-stage.json": "55f4f43d9eab104491ff21480aefdc78501327d383d43b77f1da93bbada6c7fa",
+    "vww-pilot.json": "252b0da7b1a193fd18ba4e8eb9af76165f4e910e55203fd1fbecf50240aabf4e",
+    "vww-study.json": "b6fe6afdce2dd40a03a7b574259c670489ec5532d86c3b311f23f6d74906a580",
+    "vww-tune.json": "a61c4b2a5cec6f4ab0a4e0fb13f946eaeaba6dd6eed2c7251ce2a2e965e40a6d"
+  }
+}

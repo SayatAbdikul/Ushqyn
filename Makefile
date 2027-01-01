@@ -74,6 +74,11 @@ help:
 	@echo "  p15-simulate   Build and simulate new Phase 15 compiler output"
 	@echo "  p15-goals      Require repeated KWS <= 0.400 ms and VWW <= 0.920 ms"
 	@echo "  p15-stretch    Require repeated KWS <= 0.395 ms and VWW <= 0.900 ms"
+	@echo "  p16-prepare    Fetch the two pinned INT8 checkpoints if missing"
+	@echo "  p16-check      Recompile and check all six models and the saved evidence"
+	@echo "  p16-extract    Prepare cold, prime and warm programs for the 72 MHz board"
+	@echo "  p16-replay     Replay the original Phase 15 comparison through final write"
+	@echo "  p16-simulate   Simulate all six studies with cached calibration and test data"
 	@echo "  heavy-test     Full MLP MNIST cocotb test (requires Verilator)"
 	@echo "                 Pass NUM_IMAGES=N to test N images (default: 2 here)."
 	@echo "  clean          Remove generated artifacts and caches"
@@ -239,6 +244,24 @@ p14-goals:
 
 p14-stretch:
 	$(PYTHON) tools/phase14/release.py check --require-stretch
+
+.PHONY: p16-prepare p16-check p16-extract p16-replay p16-simulate
+p16-prepare:
+	$(PYTHON) -m tools.phase16.regression --prepare
+
+p16-check:
+	$(PYTHON) -m tools.phase16.release check
+	$(PYTHON) -m unittest discover -s test/phase16
+
+p16-extract:
+	$(PYTHON) -m tools.phase16.release extract
+
+p16-replay: p15-extract
+	$(PYTHON) -m tools.phase16.release replay
+
+p16-simulate: p15-extract
+	$(PYTHON) -m tools.phase16.original_examples --offline
+	$(PYTHON) -m tools.phase16.release simulate
 
 .PHONY: p15-check p15-extract p15-replay p15-simulate p15-goals p15-stretch
 p15-check:

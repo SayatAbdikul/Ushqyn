@@ -1,0 +1,387 @@
+{
+  "ablations": {
+    "double": {
+      "best": "cold",
+      "binaries": {
+        "cold": "0cd079645ecc7205b21ad5c36ae82a744e24c32349fea4c23300c3979dcd3701",
+        "payload": "422b091b89462f4320d804b7c0a64f7a92779ef7032e4e9d74be8fd0715c811d",
+        "prime": "0cd079645ecc7205b21ad5c36ae82a744e24c32349fea4c23300c3979dcd3701",
+        "warm": "0cd079645ecc7205b21ad5c36ae82a744e24c32349fea4c23300c3979dcd3701"
+      },
+      "cuts": [],
+      "delayed_cold": {
+        "measured": 5348,
+        "predicted": 4890
+      },
+      "measured": {
+        "cold": 9505,
+        "retained": 9554
+      },
+      "predicted": {
+        "cold": 9468,
+        "cycles": 9468,
+        "retained": 9468,
+        "runs": 2,
+        "selected": "cold"
+      },
+      "regret_cycles": 0,
+      "regret_pct": 0.0,
+      "runs": 2,
+      "selected": "cold",
+      "selected_cycles": 9505
+    },
+    "full": {
+      "best": "retained",
+      "binaries": {
+        "cold": "4fce9c623b39269c67a2a3f9d404840957bd7df815b07b096d84796155a872c7",
+        "payload": "983f8a8aee19ebcced2865111f5dca659155f00781d787a0a649030abaa49aaa",
+        "prime": "76372c2256f0aada2ba0f342a87bd43cd67d521782574df28bab230da0f933b1",
+        "warm": "1a8ac8301bd714a0a6506356a697df8b19c65538f023cadb8c3dca773b95675d"
+      },
+      "cuts": [],
+      "delayed_cold": {
+        "measured": 5289,
+        "predicted": 4890
+      },
+      "measured": {
+        "cold": 9505,
+        "retained": 9461
+      },
+      "predicted": {
+        "cold": 9468,
+        "cycles": 9380,
+        "retained": 9380,
+        "runs": 2,
+        "selected": "retained"
+      },
+      "regret_cycles": 0,
+      "regret_pct": 0.0,
+      "runs": 2,
+      "selected": "retained",
+      "selected_cycles": 9461
+    },
+    "prefetch": {
+      "best": "retained",
+      "binaries": {
+        "cold": "4fce9c623b39269c67a2a3f9d404840957bd7df815b07b096d84796155a872c7",
+        "payload": "983f8a8aee19ebcced2865111f5dca659155f00781d787a0a649030abaa49aaa",
+        "prime": "76372c2256f0aada2ba0f342a87bd43cd67d521782574df28bab230da0f933b1",
+        "warm": "1a8ac8301bd714a0a6506356a697df8b19c65538f023cadb8c3dca773b95675d"
+      },
+      "cuts": [],
+      "delayed_cold": {
+        "measured": 5289,
+        "predicted": 4890
+      },
+      "measured": {
+        "cold": 9505,
+        "retained": 9461
+      },
+      "predicted": {
+        "cold": 9468,
+        "cycles": 9380,
+        "retained": 9380,
+        "runs": 2,
+        "selected": "retained"
+      },
+      "regret_cycles": 0,
+      "regret_pct": 0.0,
+      "runs": 2,
+      "selected": "retained",
+      "selected_cycles": 9461
+    }
+  },
+  "cold_method": "repeat one measured reset run per distinct input",
+  "hardware_softmax": false,
+  "inputs_sha256": [
+    "b9ecf0bc562fd716648f3d19f9cee0d5e6bbc8131871a482b5c2b661789ea904",
+    "fa0afce6fbd6175d3abba3a285d9954bdc533a5770ef46bef7205c0a0ca9a52c"
+  ],
+  "rank_loss": {
+    "measured_policy": "prefetch",
+    "predicted_policy": "prefetch",
+    "regret_cycles": 0,
+    "regret_pct": 0.0
+  },
+  "retained_method": "one simulated session per binary, with shared prefixes",
+  "sessions": [
+    {
+      "best": "cold",
+      "binaries": {
+        "cold": "4fce9c623b39269c67a2a3f9d404840957bd7df815b07b096d84796155a872c7",
+        "payload": "983f8a8aee19ebcced2865111f5dca659155f00781d787a0a649030abaa49aaa",
+        "prime": "76372c2256f0aada2ba0f342a87bd43cd67d521782574df28bab230da0f933b1",
+        "warm": "1a8ac8301bd714a0a6506356a697df8b19c65538f023cadb8c3dca773b95675d"
+      },
+      "cuts": [],
+      "measured": {
+        "cold": 4754,
+        "retained": 4777
+      },
+      "predicted": {
+        "cold": 4734,
+        "cycles": 4734,
+        "retained": 4734,
+        "runs": 1,
+        "selected": "cold"
+      },
+      "regret_cycles": 0,
+      "regret_pct": 0.0,
+      "runs": 1,
+      "selected": "cold",
+      "selected_cycles": 4754
+    },
+    {
+      "best": "retained",
+      "binaries": {
+        "cold": "4fce9c623b39269c67a2a3f9d404840957bd7df815b07b096d84796155a872c7",
+        "payload": "983f8a8aee19ebcced2865111f5dca659155f00781d787a0a649030abaa49aaa",
+        "prime": "76372c2256f0aada2ba0f342a87bd43cd67d521782574df28bab230da0f933b1",
+        "warm": "1a8ac8301bd714a0a6506356a697df8b19c65538f023cadb8c3dca773b95675d"
+      },
+      "cuts": [],
+      "measured": {
+        "cold": 9505,
+        "retained": 9461
+      },
+      "predicted": {
+        "cold": 9468,
+        "cycles": 9380,
+        "retained": 9380,
+        "runs": 2,
+        "selected": "retained"
+      },
+      "regret_cycles": 0,
+      "regret_pct": 0.0,
+      "runs": 2,
+      "selected": "retained",
+      "selected_cycles": 9461
+    },
+    {
+      "best": "retained",
+      "binaries": {
+        "cold": "4fce9c623b39269c67a2a3f9d404840957bd7df815b07b096d84796155a872c7",
+        "payload": "983f8a8aee19ebcced2865111f5dca659155f00781d787a0a649030abaa49aaa",
+        "prime": "76372c2256f0aada2ba0f342a87bd43cd67d521782574df28bab230da0f933b1",
+        "warm": "1a8ac8301bd714a0a6506356a697df8b19c65538f023cadb8c3dca773b95675d"
+      },
+      "cuts": [],
+      "measured": {
+        "cold": 28515,
+        "retained": 28188
+      },
+      "predicted": {
+        "cold": 28404,
+        "cycles": 27964,
+        "retained": 27964,
+        "runs": 6,
+        "selected": "retained"
+      },
+      "regret_cycles": 0,
+      "regret_pct": 0.0,
+      "runs": 6,
+      "selected": "retained",
+      "selected_cycles": 28188
+    },
+    {
+      "best": "retained",
+      "binaries": {
+        "cold": "4fce9c623b39269c67a2a3f9d404840957bd7df815b07b096d84796155a872c7",
+        "payload": "983f8a8aee19ebcced2865111f5dca659155f00781d787a0a649030abaa49aaa",
+        "prime": "76372c2256f0aada2ba0f342a87bd43cd67d521782574df28bab230da0f933b1",
+        "warm": "1a8ac8301bd714a0a6506356a697df8b19c65538f023cadb8c3dca773b95675d"
+      },
+      "cuts": [],
+      "measured": {
+        "cold": 114060,
+        "retained": 112461
+      },
+      "predicted": {
+        "cold": 113616,
+        "cycles": 111592,
+        "retained": 111592,
+        "runs": 24,
+        "selected": "retained"
+      },
+      "regret_cycles": 0,
+      "regret_pct": 0.0,
+      "runs": 24,
+      "selected": "retained",
+      "selected_cycles": 112461
+    }
+  ],
+  "simulations": [
+    {
+      "delayed": false,
+      "elapsed_cycles": [
+        4754,
+        4751
+      ],
+      "launches": 2,
+      "payload": "983f8a8aee19ebcced2865111f5dca659155f00781d787a0a649030abaa49aaa",
+      "programs": {
+        "cold": "4fce9c623b39269c67a2a3f9d404840957bd7df815b07b096d84796155a872c7"
+      },
+      "score_cycles": [
+        4748,
+        4745
+      ],
+      "session": false
+    },
+    {
+      "delayed": false,
+      "elapsed_cycles": [
+        4777,
+        4684,
+        4681,
+        4681,
+        4684,
+        4681,
+        4681,
+        4684,
+        4681,
+        4681,
+        4684,
+        4681,
+        4681,
+        4681,
+        4684,
+        4681,
+        4681,
+        4684,
+        4681,
+        4681,
+        4681,
+        4684,
+        4681,
+        4681
+      ],
+      "launches": 24,
+      "payload": "983f8a8aee19ebcced2865111f5dca659155f00781d787a0a649030abaa49aaa",
+      "programs": {
+        "prime": "76372c2256f0aada2ba0f342a87bd43cd67d521782574df28bab230da0f933b1",
+        "warm": "1a8ac8301bd714a0a6506356a697df8b19c65538f023cadb8c3dca773b95675d"
+      },
+      "score_cycles": [
+        4771,
+        4678,
+        4675,
+        4675,
+        4678,
+        4675,
+        4675,
+        4678,
+        4675,
+        4675,
+        4678,
+        4675,
+        4675,
+        4675,
+        4678,
+        4675,
+        4675,
+        4678,
+        4675,
+        4675,
+        4675,
+        4678,
+        4675,
+        4675
+      ],
+      "session": true
+    },
+    {
+      "delayed": false,
+      "elapsed_cycles": [
+        4754,
+        4751
+      ],
+      "launches": 2,
+      "payload": "422b091b89462f4320d804b7c0a64f7a92779ef7032e4e9d74be8fd0715c811d",
+      "programs": {
+        "cold": "0cd079645ecc7205b21ad5c36ae82a744e24c32349fea4c23300c3979dcd3701"
+      },
+      "score_cycles": [
+        4748,
+        4745
+      ],
+      "session": false
+    },
+    {
+      "delayed": false,
+      "elapsed_cycles": [
+        4777,
+        4777
+      ],
+      "launches": 2,
+      "payload": "422b091b89462f4320d804b7c0a64f7a92779ef7032e4e9d74be8fd0715c811d",
+      "programs": {
+        "prime": "0cd079645ecc7205b21ad5c36ae82a744e24c32349fea4c23300c3979dcd3701",
+        "warm": "0cd079645ecc7205b21ad5c36ae82a744e24c32349fea4c23300c3979dcd3701"
+      },
+      "score_cycles": [
+        4771,
+        4771
+      ],
+      "session": true
+    },
+    {
+      "delayed": true,
+      "elapsed_cycles": [
+        5348
+      ],
+      "launches": 1,
+      "payload": "422b091b89462f4320d804b7c0a64f7a92779ef7032e4e9d74be8fd0715c811d",
+      "programs": {
+        "cold": "0cd079645ecc7205b21ad5c36ae82a744e24c32349fea4c23300c3979dcd3701"
+      },
+      "score_cycles": [
+        5342
+      ],
+      "session": false
+    },
+    {
+      "delayed": true,
+      "elapsed_cycles": [
+        5289
+      ],
+      "launches": 1,
+      "payload": "983f8a8aee19ebcced2865111f5dca659155f00781d787a0a649030abaa49aaa",
+      "programs": {
+        "cold": "4fce9c623b39269c67a2a3f9d404840957bd7df815b07b096d84796155a872c7"
+      },
+      "score_cycles": [
+        5283
+      ],
+      "session": false
+    }
+  ],
+  "stream": {
+    "best": "retained",
+    "binaries": {
+      "cold": "4fce9c623b39269c67a2a3f9d404840957bd7df815b07b096d84796155a872c7",
+      "payload": "983f8a8aee19ebcced2865111f5dca659155f00781d787a0a649030abaa49aaa",
+      "prime": "76372c2256f0aada2ba0f342a87bd43cd67d521782574df28bab230da0f933b1",
+      "warm": "1a8ac8301bd714a0a6506356a697df8b19c65538f023cadb8c3dca773b95675d"
+    },
+    "cuts": [],
+    "measured": {
+      "cold": 4752.434782608696,
+      "retained": 4681.913043478261
+    },
+    "predicted": {
+      "cold": 4734,
+      "cycles": 4646,
+      "retained": 4646,
+      "runs": "stream",
+      "selected": "retained"
+    },
+    "regret_cycles": 0.0,
+    "regret_pct": 0.0,
+    "runs": "stream",
+    "selected": "retained",
+    "selected_cycles": 4681.913043478261
+  },
+  "stream_samples": 23,
+  "units": "device cycles through HALT"
+}

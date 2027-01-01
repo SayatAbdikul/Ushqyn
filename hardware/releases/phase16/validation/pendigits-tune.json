@@ -1,0 +1,76 @@
+{
+  "calibration_sha256": [
+    "33276ec1198285db0bcb2ca63089fa75fe777a299799eaa47779ae7ad209ab3d",
+    "7cd4d5e12dbf7865806108c4fcbcbfab395606cdc9dab39cae536e1880a6a12b"
+  ],
+  "candidates": [
+    {
+      "cold": [
+        1619,
+        1619
+      ],
+      "decision": {
+        "cold": 1619.0,
+        "cycles": 1583.0,
+        "retained": 1583.0,
+        "runs": "stream",
+        "selected": "retained"
+      },
+      "hashes": {
+        "cold": "f4c2fc75429d958dd071f03a19247bab5d5c45688b93b7bc960eb5442dd9fe92",
+        "payload": "0bdc4bc8d127a82aa4124c54e7b120e74ab35fa9d8e5f25e54ae4fb55470202b",
+        "prime": "971a9d961ca027b61ebdf58a81e8eea7059ce36874f38c32c89f4e8f4dd04152",
+        "warm": "e0229aa2a361993f212251e243e606d3b46c5eba63dc4471286c69bfc30edba8"
+      },
+      "retained": [
+        1769,
+        1583
+      ]
+    },
+    {
+      "cold": [
+        1622,
+        1619
+      ],
+      "decision": {
+        "cold": 1620.5,
+        "cycles": 1620.5,
+        "retained": 1625.0,
+        "runs": "stream",
+        "selected": "cold"
+      },
+      "hashes": {
+        "cold": "5703449e9eaa00fdae319856248061922ec3efd7a038e2d5592d8d549f29f2ff",
+        "payload": "6cdcbf3993d74431637ed05f46caa0d256ac65842dc57bb5e846c6d3d1b5bbd5",
+        "prime": "5703449e9eaa00fdae319856248061922ec3efd7a038e2d5592d8d549f29f2ff",
+        "warm": "5703449e9eaa00fdae319856248061922ec3efd7a038e2d5592d8d549f29f2ff"
+      },
+      "retained": [
+        1625,
+        1625
+      ]
+    }
+  ],
+  "decision": {
+    "cold": 1619.0,
+    "cycles": 1583.0,
+    "retained": 1583.0,
+    "runs": "stream",
+    "selected": "retained"
+  },
+  "default": {
+    "cold": "f4c2fc75429d958dd071f03a19247bab5d5c45688b93b7bc960eb5442dd9fe92",
+    "payload": "0bdc4bc8d127a82aa4124c54e7b120e74ab35fa9d8e5f25e54ae4fb55470202b",
+    "prime": "971a9d961ca027b61ebdf58a81e8eea7059ce36874f38c32c89f4e8f4dd04152",
+    "warm": "e0229aa2a361993f212251e243e606d3b46c5eba63dc4471286c69bfc30edba8"
+  },
+  "selected": 0,
+  "status": "measured",
+  "tested": 2,
+  "winner": {
+    "cold": "f4c2fc75429d958dd071f03a19247bab5d5c45688b93b7bc960eb5442dd9fe92",
+    "payload": "0bdc4bc8d127a82aa4124c54e7b120e74ab35fa9d8e5f25e54ae4fb55470202b",
+    "prime": "971a9d961ca027b61ebdf58a81e8eea7059ce36874f38c32c89f4e8f4dd04152",
+    "warm": "e0229aa2a361993f212251e243e606d3b46c5eba63dc4471286c69bfc30edba8"
+  }
+}

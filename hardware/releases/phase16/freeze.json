@@ -1,0 +1,55 @@
+{
+  "beam": 32,
+  "budget": 3,
+  "calibration_examples": 2,
+  "compiler": "057ab85a053aa61f6b32a70fc8ff293116320078c1ace08b26e92d49bc04db5d",
+  "development": {
+    "kws": {
+      "cold": "a72bc5519f13a3e5fc66656149839ed9562cbd367abc1cc43cae3a8fa21602b3",
+      "payload": "c44b8cb7125d45c9e0be99b0cf0d521b805b7aad87cbeb6175896407863a49d8",
+      "prime": "c1f5ed01a3a5a40f83900435ced1c2eca5b4ec60f7dc564bc820e5b7488b26c9",
+      "warm": "72e677c76b5c5502b9f94af81bd75e68e1917ebd99f72fca480a7ad74fb88f02"
+    },
+    "optdigits": {
+      "cold": "4fce9c623b39269c67a2a3f9d404840957bd7df815b07b096d84796155a872c7",
+      "payload": "983f8a8aee19ebcced2865111f5dca659155f00781d787a0a649030abaa49aaa",
+      "prime": "76372c2256f0aada2ba0f342a87bd43cd67d521782574df28bab230da0f933b1",
+      "warm": "1a8ac8301bd714a0a6506356a697df8b19c65538f023cadb8c3dca773b95675d"
+    },
+    "sonar": {
+      "cold": "76e22cda110052f0aabe68c0821daedd4b9c3d4e050e814f397755cf6fdab143",
+      "payload": "ffc6a1632ca3d07530ea273c3f61eb29db668ea8977f13f140891499f2616bef",
+      "prime": "b6f217d7125fcb60b3810f672469555148b94ae05845de0e9645bdfbdc1129f5",
+      "warm": "0eff9b3dfe8377a848e9f697497d7c8dde1187c44ccf61b1f9dd3061407f04ca"
+    },
+    "vww": {
+      "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312",
+      "payload": "e46cb04a3f85d5ec88637034e75fc5fa6b3519caaf892a50d2aab90d61f6c30b",
+      "prime": "cb18669e5e853a6a6cc9801a176d93165fc6703f86560cbf6b454295a5ca516a",
+      "warm": "874287f4317a30688b8f33d84650a56b7b0679a071bd29ef40ab3375e742116e"
+    }
+  },
+  "mode": "stream",
+  "real_inputs": 32,
+  "regression": {
+    "kws": [
+      5,
+      150453,
+      145261
+    ],
+    "vww": [
+      3,
+      198582,
+      198386
+    ]
+  },
+  "session_lengths": [
+    1,
+    2,
+    6,
+    24,
+    "stream"
+  ],
+  "stress_seed": 6062,
+  "tuner": "a400ebfe7c41eaf8f7b35f9da86acb58c5d3801f84de3c24251f177d666a6049"
+}

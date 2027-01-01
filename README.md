@@ -82,6 +82,14 @@ hardware Softmax and the final write averages **0.4035 ms KWS** and
 Run `make p15-check` to verify the compiler and `make p15-extract` to
 prepare the board package.
 
+The [Phase 16 scheduler](hardware/releases/phase16/README.md) compiles
+six INT8 TensorFlow Lite models for that same image. It selects a schedule
+from the graph and the expected number of inputs. All four matched
+simulations stayed within 1% of Phase 15. Warm latency averaged
+**0.4039 ms KWS** and **0.9199 ms VWW**. One reserved model required
+a compiler fix after the first test. See the release for accuracy
+differences, reproduction commands and the offline board client.
+
 The earlier reset-corrected G3 on-chip release separately passed MLP → SmallCNN →
 MLP with 1,000 exact jobs per stage and a 10,000-image SmallCNN run. The Phase 4
 release established exact autonomous SDRAM execution of all 22 KWS and 58 VWW

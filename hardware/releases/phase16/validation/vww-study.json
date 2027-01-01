@@ -1,0 +1,491 @@
+{
+  "ablations": {
+    "double": {
+      "best": "retained",
+      "binaries": {
+        "cold": "e91838610d9342af732689e9a0af3e59738877081c61a4320e9451173faecb3d",
+        "payload": "0a4330b93969ba3d6a835d1c5271ad84992c7d449732176bfbf0fa5bfb38162f",
+        "prime": "e91838610d9342af732689e9a0af3e59738877081c61a4320e9451173faecb3d",
+        "warm": "4bf84129d5e05d2ed3411e444decedbe8bd6ddda090e9e2c1644447dacfa19a1"
+      },
+      "cuts": [],
+      "delayed_cold": {
+        "measured": 74733,
+        "predicted": 67051
+      },
+      "measured": {
+        "cold": 136699,
+        "retained": 136459
+      },
+      "predicted": {
+        "cold": 130176,
+        "cycles": 129896,
+        "retained": 129896,
+        "runs": 2,
+        "selected": "retained"
+      },
+      "regret_cycles": 0,
+      "regret_pct": 0.0,
+      "runs": 2,
+      "selected": "retained",
+      "selected_cycles": 136459
+    },
+    "full": {
+      "best": "retained",
+      "binaries": {
+        "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312",
+        "payload": "e46cb04a3f85d5ec88637034e75fc5fa6b3519caaf892a50d2aab90d61f6c30b",
+        "prime": "cb18669e5e853a6a6cc9801a176d93165fc6703f86560cbf6b454295a5ca516a",
+        "warm": "874287f4317a30688b8f33d84650a56b7b0679a071bd29ef40ab3375e742116e"
+      },
+      "cuts": [
+        [
+          14,
+          4
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "delayed_cold": {
+        "measured": 73198,
+        "predicted": 65420
+      },
+      "measured": {
+        "cold": 133373,
+        "retained": 133147
+      },
+      "predicted": {
+        "cold": 127354,
+        "cycles": 127004,
+        "retained": 127004,
+        "runs": 2,
+        "selected": "retained"
+      },
+      "regret_cycles": 0,
+      "regret_pct": 0.0,
+      "runs": 2,
+      "selected": "retained",
+      "selected_cycles": 133147
+    },
+    "prefetch": {
+      "best": "retained",
+      "binaries": {
+        "cold": "8f913553a18bc54e36241398453a974a936aea01e9bef37eff4cefacd3517e27",
+        "payload": "6182cc0fc899af6e51f62fef734cd061b84440da5d3127de49152c8a91f08aaf",
+        "prime": "55a8673e34b989b2ec009d43e05331e16b188395f6d01692c68841a83acb1ad4",
+        "warm": "9eff2e15bc6694c695a03652e410998ae56e711c528b2a6196ecc348c39dd895"
+      },
+      "cuts": [],
+      "delayed_cold": {
+        "measured": 73991,
+        "predicted": 66222
+      },
+      "measured": {
+        "cold": 134932,
+        "retained": 134704
+      },
+      "predicted": {
+        "cold": 128612,
+        "cycles": 128262,
+        "retained": 128262,
+        "runs": 2,
+        "selected": "retained"
+      },
+      "regret_cycles": 0,
+      "regret_pct": 0.0,
+      "runs": 2,
+      "selected": "retained",
+      "selected_cycles": 134704
+    }
+  },
+  "cold_method": "repeat one measured reset run per distinct input",
+  "hardware_softmax": true,
+  "inputs_sha256": [
+    "53dc2bf5d7146e4bfe3e08b480f5ac78117cf29949b69985b4eb324d5819de26",
+    "f472b816605331d82463cc8d38b72ed28ef93d30775a7c3dd9030879badcd482"
+  ],
+  "rank_loss": {
+    "measured_policy": "full",
+    "predicted_policy": "full",
+    "regret_cycles": 0,
+    "regret_pct": 0.0
+  },
+  "retained_method": "one simulated session per binary, with shared prefixes",
+  "sessions": [
+    {
+      "best": "cold",
+      "binaries": {
+        "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312",
+        "payload": "e46cb04a3f85d5ec88637034e75fc5fa6b3519caaf892a50d2aab90d61f6c30b",
+        "prime": "cb18669e5e853a6a6cc9801a176d93165fc6703f86560cbf6b454295a5ca516a",
+        "warm": "874287f4317a30688b8f33d84650a56b7b0679a071bd29ef40ab3375e742116e"
+      },
+      "cuts": [
+        [
+          14,
+          4
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "measured": {
+        "cold": 66566,
+        "retained": 66638
+      },
+      "predicted": {
+        "cold": 63677,
+        "cycles": 63677,
+        "retained": 63682,
+        "runs": 1,
+        "selected": "cold"
+      },
+      "regret_cycles": 0,
+      "regret_pct": 0.0,
+      "runs": 1,
+      "selected": "cold",
+      "selected_cycles": 66566
+    },
+    {
+      "best": "retained",
+      "binaries": {
+        "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312",
+        "payload": "e46cb04a3f85d5ec88637034e75fc5fa6b3519caaf892a50d2aab90d61f6c30b",
+        "prime": "cb18669e5e853a6a6cc9801a176d93165fc6703f86560cbf6b454295a5ca516a",
+        "warm": "874287f4317a30688b8f33d84650a56b7b0679a071bd29ef40ab3375e742116e"
+      },
+      "cuts": [
+        [
+          14,
+          4
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "measured": {
+        "cold": 133373,
+        "retained": 133147
+      },
+      "predicted": {
+        "cold": 127354,
+        "cycles": 127004,
+        "retained": 127004,
+        "runs": 2,
+        "selected": "retained"
+      },
+      "regret_cycles": 0,
+      "regret_pct": 0.0,
+      "runs": 2,
+      "selected": "retained",
+      "selected_cycles": 133147
+    },
+    {
+      "best": "retained",
+      "binaries": {
+        "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312",
+        "payload": "e46cb04a3f85d5ec88637034e75fc5fa6b3519caaf892a50d2aab90d61f6c30b",
+        "prime": "cb18669e5e853a6a6cc9801a176d93165fc6703f86560cbf6b454295a5ca516a",
+        "warm": "874287f4317a30688b8f33d84650a56b7b0679a071bd29ef40ab3375e742116e"
+      },
+      "cuts": [
+        [
+          14,
+          4
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "measured": {
+        "cold": 400119,
+        "retained": 398704
+      },
+      "predicted": {
+        "cold": 382062,
+        "cycles": 380292,
+        "retained": 380292,
+        "runs": 6,
+        "selected": "retained"
+      },
+      "regret_cycles": 0,
+      "regret_pct": 0.0,
+      "runs": 6,
+      "selected": "retained",
+      "selected_cycles": 398704
+    },
+    {
+      "best": "retained",
+      "binaries": {
+        "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312",
+        "payload": "e46cb04a3f85d5ec88637034e75fc5fa6b3519caaf892a50d2aab90d61f6c30b",
+        "prime": "cb18669e5e853a6a6cc9801a176d93165fc6703f86560cbf6b454295a5ca516a",
+        "warm": "874287f4317a30688b8f33d84650a56b7b0679a071bd29ef40ab3375e742116e"
+      },
+      "cuts": [
+        [
+          14,
+          4
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "measured": {
+        "cold": 1600476,
+        "retained": 1593706
+      },
+      "predicted": {
+        "cold": 1528248,
+        "cycles": 1520088,
+        "retained": 1520088,
+        "runs": 24,
+        "selected": "retained"
+      },
+      "regret_cycles": 0,
+      "regret_pct": 0.0,
+      "runs": 24,
+      "selected": "retained",
+      "selected_cycles": 1593706
+    }
+  ],
+  "simulations": [
+    {
+      "delayed": false,
+      "elapsed_cycles": [
+        66566,
+        66807
+      ],
+      "launches": 2,
+      "payload": "e46cb04a3f85d5ec88637034e75fc5fa6b3519caaf892a50d2aab90d61f6c30b",
+      "programs": {
+        "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312"
+      },
+      "score_cycles": [
+        66158,
+        66399
+      ],
+      "session": false
+    },
+    {
+      "delayed": false,
+      "elapsed_cycles": [
+        66638,
+        66509,
+        66275,
+        66510,
+        66267,
+        66505,
+        66268,
+        66509,
+        66275,
+        66510,
+        66267,
+        66505,
+        66268,
+        66509,
+        66275,
+        66510,
+        66267,
+        66505,
+        66268,
+        66509,
+        66275,
+        66510,
+        66267,
+        66505
+      ],
+      "launches": 24,
+      "payload": "e46cb04a3f85d5ec88637034e75fc5fa6b3519caaf892a50d2aab90d61f6c30b",
+      "programs": {
+        "prime": "cb18669e5e853a6a6cc9801a176d93165fc6703f86560cbf6b454295a5ca516a",
+        "warm": "874287f4317a30688b8f33d84650a56b7b0679a071bd29ef40ab3375e742116e"
+      },
+      "score_cycles": [
+        66230,
+        66386,
+        66152,
+        66387,
+        66144,
+        66382,
+        66145,
+        66386,
+        66152,
+        66387,
+        66144,
+        66382,
+        66145,
+        66386,
+        66152,
+        66387,
+        66144,
+        66382,
+        66145,
+        66386,
+        66152,
+        66387,
+        66144,
+        66382
+      ],
+      "session": true
+    },
+    {
+      "delayed": false,
+      "elapsed_cycles": [
+        68230,
+        68469
+      ],
+      "launches": 2,
+      "payload": "0a4330b93969ba3d6a835d1c5271ad84992c7d449732176bfbf0fa5bfb38162f",
+      "programs": {
+        "cold": "e91838610d9342af732689e9a0af3e59738877081c61a4320e9451173faecb3d"
+      },
+      "score_cycles": [
+        67822,
+        68061
+      ],
+      "session": false
+    },
+    {
+      "delayed": false,
+      "elapsed_cycles": [
+        68253,
+        68206
+      ],
+      "launches": 2,
+      "payload": "0a4330b93969ba3d6a835d1c5271ad84992c7d449732176bfbf0fa5bfb38162f",
+      "programs": {
+        "prime": "e91838610d9342af732689e9a0af3e59738877081c61a4320e9451173faecb3d",
+        "warm": "4bf84129d5e05d2ed3411e444decedbe8bd6ddda090e9e2c1644447dacfa19a1"
+      },
+      "score_cycles": [
+        67845,
+        68083
+      ],
+      "session": true
+    },
+    {
+      "delayed": true,
+      "elapsed_cycles": [
+        74733
+      ],
+      "launches": 1,
+      "payload": "0a4330b93969ba3d6a835d1c5271ad84992c7d449732176bfbf0fa5bfb38162f",
+      "programs": {
+        "cold": "e91838610d9342af732689e9a0af3e59738877081c61a4320e9451173faecb3d"
+      },
+      "score_cycles": [
+        74165
+      ],
+      "session": false
+    },
+    {
+      "delayed": false,
+      "elapsed_cycles": [
+        67347,
+        67585
+      ],
+      "launches": 2,
+      "payload": "6182cc0fc899af6e51f62fef734cd061b84440da5d3127de49152c8a91f08aaf",
+      "programs": {
+        "cold": "8f913553a18bc54e36241398453a974a936aea01e9bef37eff4cefacd3517e27"
+      },
+      "score_cycles": [
+        66939,
+        67177
+      ],
+      "session": false
+    },
+    {
+      "delayed": false,
+      "elapsed_cycles": [
+        67422,
+        67282
+      ],
+      "launches": 2,
+      "payload": "6182cc0fc899af6e51f62fef734cd061b84440da5d3127de49152c8a91f08aaf",
+      "programs": {
+        "prime": "55a8673e34b989b2ec009d43e05331e16b188395f6d01692c68841a83acb1ad4",
+        "warm": "9eff2e15bc6694c695a03652e410998ae56e711c528b2a6196ecc348c39dd895"
+      },
+      "score_cycles": [
+        67014,
+        67159
+      ],
+      "session": true
+    },
+    {
+      "delayed": true,
+      "elapsed_cycles": [
+        73991
+      ],
+      "launches": 1,
+      "payload": "6182cc0fc899af6e51f62fef734cd061b84440da5d3127de49152c8a91f08aaf",
+      "programs": {
+        "cold": "8f913553a18bc54e36241398453a974a936aea01e9bef37eff4cefacd3517e27"
+      },
+      "score_cycles": [
+        73423
+      ],
+      "session": false
+    },
+    {
+      "delayed": true,
+      "elapsed_cycles": [
+        73198
+      ],
+      "launches": 1,
+      "payload": "e46cb04a3f85d5ec88637034e75fc5fa6b3519caaf892a50d2aab90d61f6c30b",
+      "programs": {
+        "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312"
+      },
+      "score_cycles": [
+        72627
+      ],
+      "session": false
+    }
+  ],
+  "stream": {
+    "best": "retained",
+    "binaries": {
+      "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312",
+      "payload": "e46cb04a3f85d5ec88637034e75fc5fa6b3519caaf892a50d2aab90d61f6c30b",
+      "prime": "cb18669e5e853a6a6cc9801a176d93165fc6703f86560cbf6b454295a5ca516a",
+      "warm": "874287f4317a30688b8f33d84650a56b7b0679a071bd29ef40ab3375e742116e"
+    },
+    "cuts": [
+      [
+        14,
+        4
+      ],
+      [
+        16,
+        4
+      ]
+    ],
+    "measured": {
+      "cold": 66691.73913043478,
+      "retained": 66394.26086956522
+    },
+    "predicted": {
+      "cold": 63677,
+      "cycles": 63322,
+      "retained": 63322,
+      "runs": "stream",
+      "selected": "retained"
+    },
+    "regret_cycles": 0.0,
+    "regret_pct": 0.0,
+    "runs": "stream",
+    "selected": "retained",
+    "selected_cycles": 66394.26086956522
+  },
+  "stream_samples": 23,
+  "units": "device cycles through HALT"
+}

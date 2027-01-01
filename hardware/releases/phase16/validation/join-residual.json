@@ -1,0 +1,77 @@
+{
+  "rows": [
+    {
+      "drain": 37,
+      "elapsed": 1193,
+      "input_sha256": "9d908ecfb6b256def8b49a7c504e6c889c4b0e41fe6ce3e01863dd7b61a20aa0",
+      "probabilities": "959595959595959595959595",
+      "score": 482,
+      "scores": "090909090909090909090909",
+      "trace": {
+        "compared_raw_bytes": 24,
+        "compared_write_bytes": 24,
+        "layers": 2,
+        "logical_codes": 24,
+        "padding_raw_bytes": 72,
+        "padding_write_bytes": 36,
+        "stream_sha256": "a33e6194bb62628541ec89143cad27775c71e64e3e7e1e2aa042c9bc7448133d",
+        "tiles": 2
+      }
+    },
+    {
+      "drain": 37,
+      "elapsed": 908,
+      "input_sha256": "66682ab64f5c5ad41e883cb68bc79d364603ba8bed9f92b77b75981c95b348ee",
+      "probabilities": "959595959595959595959595",
+      "score": 482,
+      "scores": "7f7f7f7f7f7f7f7f7f7f7f7f",
+      "trace": {
+        "compared_raw_bytes": 24,
+        "compared_write_bytes": 24,
+        "layers": 2,
+        "logical_codes": 24,
+        "padding_raw_bytes": 72,
+        "padding_write_bytes": 36,
+        "stream_sha256": "53195b8b020837d9df452f3de3dd9bec9fc26ee2c6737070a08309ce95a71d5a",
+        "tiles": 2
+      }
+    },
+    {
+      "drain": 37,
+      "elapsed": 908,
+      "input_sha256": "f0f7c775cc67fa28506475b93aaa2af10a9ff92211f8014f35a6f642a6a8fe2e",
+      "probabilities": "959595959595959595959595",
+      "score": 482,
+      "scores": "808080808080808080808080",
+      "trace": {
+        "compared_raw_bytes": 24,
+        "compared_write_bytes": 24,
+        "layers": 2,
+        "logical_codes": 24,
+        "padding_raw_bytes": 72,
+        "padding_write_bytes": 36,
+        "stream_sha256": "95a2896f8096c5b9a0c5ac2b051e73b859d31bb86f1eb57deae8cd04853f2d3b",
+        "tiles": 2
+      }
+    },
+    {
+      "drain": 37,
+      "elapsed": 908,
+      "input_sha256": "07665350bfb989862be1bd286dcdf88d7e7b5263a902d8630a69e0b351d4609e",
+      "probabilities": "858e818580af95c280c2829c",
+      "score": 482,
+      "scores": "2f4df92e83745a7fcf7f0863",
+      "trace": {
+        "compared_raw_bytes": 24,
+        "compared_write_bytes": 24,
+        "layers": 2,
+        "logical_codes": 24,
+        "padding_raw_bytes": 72,
+        "padding_write_bytes": 36,
+        "stream_sha256": "4e229c66e0fe29c8c513134c59ed7fbad32ac3c74fc676c54647a523e2b6211f",
+        "tiles": 2
+      }
+    }
+  ],
+  "scope": "two adjacent equally quantized pooled vectors, no graph branches"
+}

@@ -1,0 +1,76 @@
+{
+  "calibration_sha256": [
+    "585d5c4823cb54db0905e480b0be179645d18e49c09478b1662c2873548410f5",
+    "02d01247fd4e730a4b81b1608c7608f324aa5e8095646a91836a26a0a951dd76"
+  ],
+  "candidates": [
+    {
+      "cold": [
+        1803,
+        1803
+      ],
+      "decision": {
+        "cold": 1803.0,
+        "cycles": 1475.0,
+        "retained": 1475.0,
+        "runs": "stream",
+        "selected": "retained"
+      },
+      "hashes": {
+        "cold": "76e22cda110052f0aabe68c0821daedd4b9c3d4e050e814f397755cf6fdab143",
+        "payload": "ffc6a1632ca3d07530ea273c3f61eb29db668ea8977f13f140891499f2616bef",
+        "prime": "b6f217d7125fcb60b3810f672469555148b94ae05845de0e9645bdfbdc1129f5",
+        "warm": "0eff9b3dfe8377a848e9f697497d7c8dde1187c44ccf61b1f9dd3061407f04ca"
+      },
+      "retained": [
+        1861,
+        1475
+      ]
+    },
+    {
+      "cold": [
+        1803,
+        1803
+      ],
+      "decision": {
+        "cold": 1803.0,
+        "cycles": 1541.0,
+        "retained": 1541.0,
+        "runs": "stream",
+        "selected": "retained"
+      },
+      "hashes": {
+        "cold": "a18f5843f47651370965c3f01ec4b7eeb2adb6b63de4f4f70e71511f1688e778",
+        "payload": "b172ebf869e2d0ee033ca587350dbea5a9fac542512fea44d651dfa4f529fed0",
+        "prime": "a18f5843f47651370965c3f01ec4b7eeb2adb6b63de4f4f70e71511f1688e778",
+        "warm": "8dedf5845c8ba985b33bbd0f62e43b48628f0b414f31e155bee04be23ce7a274"
+      },
+      "retained": [
+        1826,
+        1541
+      ]
+    }
+  ],
+  "decision": {
+    "cold": 1803.0,
+    "cycles": 1475.0,
+    "retained": 1475.0,
+    "runs": "stream",
+    "selected": "retained"
+  },
+  "default": {
+    "cold": "76e22cda110052f0aabe68c0821daedd4b9c3d4e050e814f397755cf6fdab143",
+    "payload": "ffc6a1632ca3d07530ea273c3f61eb29db668ea8977f13f140891499f2616bef",
+    "prime": "b6f217d7125fcb60b3810f672469555148b94ae05845de0e9645bdfbdc1129f5",
+    "warm": "0eff9b3dfe8377a848e9f697497d7c8dde1187c44ccf61b1f9dd3061407f04ca"
+  },
+  "selected": 0,
+  "status": "measured",
+  "tested": 2,
+  "winner": {
+    "cold": "76e22cda110052f0aabe68c0821daedd4b9c3d4e050e814f397755cf6fdab143",
+    "payload": "ffc6a1632ca3d07530ea273c3f61eb29db668ea8977f13f140891499f2616bef",
+    "prime": "b6f217d7125fcb60b3810f672469555148b94ae05845de0e9645bdfbdc1129f5",
+    "warm": "0eff9b3dfe8377a848e9f697497d7c8dde1187c44ccf61b1f9dd3061407f04ca"
+  }
+}

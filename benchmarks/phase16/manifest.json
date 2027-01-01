@@ -1,0 +1,153 @@
+{
+  "versions": {
+    "torch": "2.9.1",
+    "numpy": "2.3.5",
+    "tflite": "2.18.0",
+    "flatbuffers": "25.12.19",
+    "ai-edge-litert": "2.5.1"
+  },
+  "models": [
+    {
+      "name": "sonar",
+      "split": "development",
+      "classes": 2,
+      "input_shape": [
+        1,
+        15,
+        4
+      ],
+      "source": "https://archive.ics.uci.edu/static/public/151/connectionist+bench+sonar+mines+vs+rocks.zip",
+      "source_sha256": "088b0b6813fb5ab84736bc2a1e3d6bb886e317520d2f2c04152e2ed65af7a18d",
+      "seed": 1601,
+      "epochs": 75,
+      "kernel": [
+        1,
+        3
+      ],
+      "widths": [
+        24,
+        40,
+        16
+      ],
+      "train": 124,
+      "calibration": 32,
+      "evaluation": 52,
+      "train_ids_sha256": "28b178a57025c264d9381d290dbc89942f534c205c6629717da8ff6fc5f00011",
+      "float_correct": 45,
+      "litert_correct": 44,
+      "litert_probabilities_sha256": "d4222f257a790098388aaac3bceb2d69c438e669be88cede8700dcaaae545610",
+      "hashes": {
+        "model.tflite": "762452dcddd5c98fc65ad391bbd5e749e1dcce28f5e196c67b3f844e015865f6",
+        "calibration.npz": "55a3c19f64f68cc0ce28a4b1ccb68b2114374fc1b39b6a76b0a1b23968f5ebf1",
+        "evaluation.npz": "ffd1e5b5b353da5fd4a17822873efb1cb3c2aa06c6f0025349721f1eab47eb48"
+      }
+    },
+    {
+      "name": "optdigits",
+      "split": "development",
+      "classes": 10,
+      "input_shape": [
+        9,
+        9,
+        1
+      ],
+      "source": "https://archive.ics.uci.edu/static/public/80/optical+recognition+of+handwritten+digits.zip",
+      "source_sha256": "0d7b054fea010270e9b3f06411c654c5e59547732ad626381980baffe0a23fb0",
+      "seed": 1602,
+      "epochs": 22,
+      "kernel": [
+        4,
+        4
+      ],
+      "widths": [
+        16,
+        0,
+        24,
+        0,
+        48
+      ],
+      "train": 3723,
+      "calibration": 100,
+      "evaluation": 1797,
+      "train_ids_sha256": "14a0b72fb78e223d6a58e5d6a12e892eb15a2f7077e1b8044b04d92104fd479d",
+      "float_correct": 1768,
+      "litert_correct": 1768,
+      "litert_probabilities_sha256": "41cdd3b7924f913317a65c1cf3e771f21d83183a3ae1a273e736a35e87921f0b",
+      "hashes": {
+        "model.tflite": "31371a0ce233fab611b4bb035ac7fdc53c6ed8a993f7822a6c50b7997a3b0ff3",
+        "calibration.npz": "cb68594b82c4ab0c41e7ed1794c9773cc1f309243e0f805f2c4c6564521a779b",
+        "evaluation.npz": "6ee26e31ba5e55387b06fec4327270d119d2dfed42411261ba2427f3179d5101"
+      }
+    },
+    {
+      "name": "ionosphere",
+      "split": "holdout",
+      "classes": 2,
+      "input_shape": [
+        3,
+        7,
+        2
+      ],
+      "source": "https://archive.ics.uci.edu/static/public/52/ionosphere.zip",
+      "source_sha256": "4d218ece62756c99659011a13052d06464f13cb2b3d0410ce2aef16de1403860",
+      "seed": 1603,
+      "epochs": 65,
+      "kernel": [
+        2,
+        3
+      ],
+      "widths": [
+        12,
+        0,
+        20,
+        32
+      ],
+      "train": 230,
+      "calibration": 32,
+      "evaluation": 88,
+      "train_ids_sha256": "3e696c367ea5e2a3be32be289f8a6a2a5910c64389be76065ac61653b0bcb0ae",
+      "float_correct": 79,
+      "litert_correct": 79,
+      "litert_probabilities_sha256": "aa4185a617a29447078fa508e1a11ba5e7c7ae7c76b2139670aa6d35dd89781e",
+      "hashes": {
+        "model.tflite": "433aaa672283483893bd3eaa24cb760e88449443d586ef20fd44004e808794f8",
+        "calibration.npz": "45ad2a6e6a8600f9d43158a2093a257b4037130fee93a35a5d076ade9fe90510",
+        "evaluation.npz": "1a3114a422bb251a5ccddc22356f9fb1db0f58966216f647a81a433c82bc306a"
+      }
+    },
+    {
+      "name": "pendigits",
+      "split": "holdout",
+      "classes": 10,
+      "input_shape": [
+        1,
+        7,
+        4
+      ],
+      "source": "https://archive.ics.uci.edu/static/public/81/pen+based+recognition+of+handwritten+digits.zip",
+      "source_sha256": "1e02bea023613c2b11c9492f6f34caf975420455934f3527d270cee9a1f03b64",
+      "seed": 1604,
+      "epochs": 34,
+      "kernel": [
+        1,
+        5
+      ],
+      "widths": [
+        32,
+        48
+      ],
+      "train": 7394,
+      "calibration": 100,
+      "evaluation": 3498,
+      "train_ids_sha256": "345f5f3ef9a34fdf53249658bdb4962693d0872b0b7cb57ed6481e571a508c43",
+      "float_correct": 3454,
+      "litert_correct": 3459,
+      "litert_probabilities_sha256": "7d0316df6caf617edadd35e9c4f404375f83c01deb31143302ad38bcd4f1857a",
+      "hashes": {
+        "model.tflite": "4bc9cb91213382d259b0cdc69eee93f1120f4872d9c1224969fde1e1835c7822",
+        "calibration.npz": "09c02a56c3adbf5ca06b219e0df6f312e5e8306df48d798c18d0d002b205d430",
+        "evaluation.npz": "217021b00507c7907dd67830cda796e65d4a5c9d132376b12aa78ca1fd94c85a"
+      }
+    }
+  ]
+}

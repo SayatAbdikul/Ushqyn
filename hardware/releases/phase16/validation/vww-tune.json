@@ -1,0 +1,99 @@
+{
+  "calibration_sha256": [
+    "98f1f5f70137786bd93f0f3b19f983f543df248a0097acb92373481adede3e2e",
+    "dc08c369ba587e4b3dca7fdc20405389a6f1ce3c4e59f12815fc9c89fe8c4601"
+  ],
+  "candidates": [
+    {
+      "cold": [
+        66453,
+        66427
+      ],
+      "decision": {
+        "cold": 66440.0,
+        "cycles": 66126.0,
+        "retained": 66126.0,
+        "runs": "stream",
+        "selected": "retained"
+      },
+      "hashes": {
+        "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312",
+        "payload": "e46cb04a3f85d5ec88637034e75fc5fa6b3519caaf892a50d2aab90d61f6c30b",
+        "prime": "cb18669e5e853a6a6cc9801a176d93165fc6703f86560cbf6b454295a5ca516a",
+        "warm": "874287f4317a30688b8f33d84650a56b7b0679a071bd29ef40ab3375e742116e"
+      },
+      "retained": [
+        66525,
+        66126
+      ]
+    },
+    {
+      "cold": [
+        66453,
+        66427
+      ],
+      "decision": {
+        "cold": 66440.0,
+        "cycles": 66126.0,
+        "retained": 66126.0,
+        "runs": "stream",
+        "selected": "retained"
+      },
+      "hashes": {
+        "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312",
+        "payload": "38150678b2141e471107cd25389e01e58e6d3d2e4baec288e7bbd9d3bd4adbfd",
+        "prime": "cb18669e5e853a6a6cc9801a176d93165fc6703f86560cbf6b454295a5ca516a",
+        "warm": "874287f4317a30688b8f33d84650a56b7b0679a071bd29ef40ab3375e742116e"
+      },
+      "retained": [
+        66525,
+        66126
+      ]
+    },
+    {
+      "cold": [
+        66509,
+        66481
+      ],
+      "decision": {
+        "cold": 66495.0,
+        "cycles": 66185.0,
+        "retained": 66185.0,
+        "runs": "stream",
+        "selected": "retained"
+      },
+      "hashes": {
+        "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312",
+        "payload": "0fdd58fda581e0e24cef651b4103ddf71bbd5a753d7ceea04f870009dd78fcd0",
+        "prime": "cb18669e5e853a6a6cc9801a176d93165fc6703f86560cbf6b454295a5ca516a",
+        "warm": "874287f4317a30688b8f33d84650a56b7b0679a071bd29ef40ab3375e742116e"
+      },
+      "retained": [
+        66581,
+        66185
+      ]
+    }
+  ],
+  "decision": {
+    "cold": 66440.0,
+    "cycles": 66126.0,
+    "retained": 66126.0,
+    "runs": "stream",
+    "selected": "retained"
+  },
+  "default": {
+    "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312",
+    "payload": "e46cb04a3f85d5ec88637034e75fc5fa6b3519caaf892a50d2aab90d61f6c30b",
+    "prime": "cb18669e5e853a6a6cc9801a176d93165fc6703f86560cbf6b454295a5ca516a",
+    "warm": "874287f4317a30688b8f33d84650a56b7b0679a071bd29ef40ab3375e742116e"
+  },
+  "selected": 0,
+  "status": "measured",
+  "tested": 3,
+  "winner": {
+    "cold": "e6c7c9e2deb3c7b773733bbacde70c31cf437458e4c6b19bc3ccecb94afb8312",
+    "payload": "e46cb04a3f85d5ec88637034e75fc5fa6b3519caaf892a50d2aab90d61f6c30b",
+    "prime": "cb18669e5e853a6a6cc9801a176d93165fc6703f86560cbf6b454295a5ca516a",
+    "warm": "874287f4317a30688b8f33d84650a56b7b0679a071bd29ef40ab3375e742116e"
+  }
+}

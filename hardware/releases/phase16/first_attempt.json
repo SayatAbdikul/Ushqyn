@@ -1,0 +1,33 @@
+{
+  "ionosphere": {
+    "actual_scores": [
+      44,
+      -35
+    ],
+    "compiler": "057ab85a053aa61f6b32a70fc8ff293116320078c1ace08b26e92d49bc04db5d",
+    "expected_scores": [
+      41,
+      -32
+    ],
+    "hashes": {
+      "cold": "da610c86d8f7561994cbf91120e41c5fec851cf0e81c54bb5e6a7bb82439dea0",
+      "payload": "8af031ed6bbfc5e249c886a6067e93ddfee470b21981ca8e8774b0a9789d9fd5",
+      "prime": "7755757bcefd3df66935eea82e6a29eb0c3964fadadf5e4216580e7cd5131c9f",
+      "warm": "eccdb6fcbcc155af76964a68508eb7325b47086444afe554f6611bf7e2372d19"
+    },
+    "model": "433aaa672283483893bd3eaa24cb760e88449443d586ef20fd44004e808794f8",
+    "reason": "Wrong score at checkpoint on first cold example. First divergent output in layer 2, pixel 3, channel 0. Expected -37, observed -13.",
+    "status": "failed"
+  },
+  "pendigits": {
+    "compiler": "057ab85a053aa61f6b32a70fc8ff293116320078c1ace08b26e92d49bc04db5d",
+    "hashes": {
+      "cold": "f4c2fc75429d958dd071f03a19247bab5d5c45688b93b7bc960eb5442dd9fe92",
+      "payload": "0bdc4bc8d127a82aa4124c54e7b120e74ab35fa9d8e5f25e54ae4fb55470202b",
+      "prime": "971a9d961ca027b61ebdf58a81e8eea7059ce36874f38c32c89f4e8f4dd04152",
+      "warm": "e0229aa2a361993f212251e243e606d3b46c5eba63dc4471286c69bfc30edba8"
+    },
+    "model": "4bc9cb91213382d259b0cdc69eee93f1120f4872d9c1224969fde1e1835c7822",
+    "status": "passed"
+  }
+}

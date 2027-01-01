@@ -1,0 +1,32 @@
+{
+  "cuts": [
+    [
+      14,
+      4
+    ],
+    [
+      16,
+      4
+    ]
+  ],
+  "elapsed": [
+    69815,
+    70055
+  ],
+  "hashes": {
+    "cold": "1d15eaa3e35640565556ecd6ad654dd46206688d1fb3fa9343c150214a124e12",
+    "payload": "2c2c74e07a959ed02db9f15ee3ce78426db4039515be2f065ec9cd1ca867a005",
+    "prime": "351b860c0312b58ce253ce9fcde8ee6df6ca6083118fd940d23b6e68030102e1",
+    "warm": "9641e2f4432fa93141429af9d52ab4ac069095b2f7f328957fbf7d8b0c2a8151"
+  },
+  "input_count": 2,
+  "predicted": {
+    "drain_and_softmax": 431,
+    "engine": 62471,
+    "overlap": 11332,
+    "refresh": 24,
+    "score": 66251,
+    "setup": 14608,
+    "total": 66682
+  }
+}
